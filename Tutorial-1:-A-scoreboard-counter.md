@@ -1,5 +1,4 @@
 # Tutorial 1: A scoreboard counter
-Ok let's get started with MPL shall we?
 
 For our first application we will create a counter. It should count the positive integers from 1 to 9.
 We will use a scoreboard COUNTER to increment the number every tick and display it.
