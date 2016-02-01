@@ -12,6 +12,8 @@ the first thing you should do is to execute the following two commands in Minecr
 * /gamerule commandBlockOutput false
 * /gamerule logAdminCommands false
 
+Ok let's get started with MPL shall we? [[Tutorial 1|Tutorial-1:-A-scoreboard-counter]] 
+
 ## Tutorial 2 - Commandblock modifier
 In the first Tutorial we learned how to compile and import an application into Minecraft, but we had do manually adjust a few things because we didn't use any MPL-specific Syntax.
 Now we will cover commandblock modifier that specify whether a an _impulse_, _chain_ or _repeat_ commandblock will be generated and whether or not it is _conditional_ or _needs redstone_.
