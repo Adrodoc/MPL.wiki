@@ -21,4 +21,4 @@ We still need to setup the scoreboard, so we can actually use the function. For 
 
 Now we can change the first generated commandblock to be **Repeat** and **Needs Redstone** and supply it with a redstone signal. Voila we have a counter.
 
-Continue with [[Tutorial 2|Tutorial-2]].
+Continue with [[Tutorial-2:-Commandblock-modifier]].
