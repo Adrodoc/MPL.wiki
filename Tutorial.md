@@ -12,30 +12,6 @@ the first thing you should do is to execute the following two commands in Minecr
 * /gamerule commandBlockOutput false
 * /gamerule logAdminCommands false
 
-## Tutorial 1 - A scoreboard counter
-Ok let's get started with MPL shall we?
-
-For our first application we will create a counter. It should count the positive integers from 1 to 9.
-We will use a scoreboard COUNTER to increment the number every tick and display it.
-
-This is our MPL-Code:
-```
-/scoreboard players add @a COUNTER 1
-/scoreboard players set @a[score_COUNTER_min=10] COUNTER 1
-```
-
-To compile the code press on the commandblock button or on the menuitem "Compile to one Command" in the File menu.
-You can then copy the text of the dialog via CTRL+C and paste it into a commandblock in Minecraft.
-Once you activate the commandblock all other commandblocks will be created.
-
-![](http://i.imgur.com/xfWTleS.png)
-
-We still need to setup the scoreboard, so we can actually use the function. For this we run the commands:
-* /scoreboard objectives add COUNTER dummy
-* /scoreboard objectives setdisplay sidebar COUNTER
-
-Now we can change the first generated commandblock to be **Repeat** and **Needs Redstone** and supply it with a redstone signal. Voila we have a counter.
-
 ## Tutorial 2 - Commandblock modifier
 In the first Tutorial we learned how to compile and import an application into Minecraft, but we had do manually adjust a few things because we didn't use any MPL-specific Syntax.
 Now we will cover commandblock modifier that specify whether a an _impulse_, _chain_ or _repeat_ commandblock will be generated and whether or not it is _conditional_ or _needs redstone_.
