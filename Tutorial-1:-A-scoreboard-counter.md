@@ -15,7 +15,7 @@ Once you activate the commandblock all other commandblocks will be created.
 
 ![](http://i.imgur.com/xfWTleS.png)
 
-We still need to setup the scoreboard, so we can actually use the function. For this we run the commands:
+We still need to setup the scoreboard, so we can actually use the counter. For this we run the commands:
 * /scoreboard objectives add COUNTER dummy
 * /scoreboard objectives setdisplay sidebar COUNTER
 
