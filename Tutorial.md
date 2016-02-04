@@ -3,7 +3,7 @@ The best way to learn MPL is to open it up and try the examples for yourself.
 
 To get started for the tutorial you should:
 * Download the latest Version of MPL
-* Start the Program by double click the Jar-File
+* Start the Program by double clicking the Jar-File
 * Open your target Minecraft world
 * Make sure commandblocks are enabled in your world
 
