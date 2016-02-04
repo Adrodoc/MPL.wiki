@@ -17,6 +17,6 @@ invert: /say not sandstone
 Note that:
 * The default _mode_ value is **chain**
 * The default _conditional_ value is **always active** and
-* The default _redstone_ value it **always active** for **chain** commands and **needs redstone** for **impulse** and **repeat**.
+* The default _redstone_ value is **always active** for **chain** commands and **needs redstone** for **impulse** and **repeat**.
 
 The invert modifier works exactly like a conditional command, but reversed. It will always activate when the previous command did not succeed. Since the _/say_ command is always successful when the condition is met, the invert of the last example depends on the _/execute ... /testfor_ command.
