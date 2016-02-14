@@ -1,11 +1,26 @@
 Tutorial 3: Processes
 
-Beeing able to create a single chain is cool, but it doesn't get us very far. Usually programs consist of multiple different parts wich can perform a special task and work together to achive the final goal.
-Many Languages call these parts functions or methods. In MPL each is called a **process**.
+Beeing able to create a single chain is cool, but it doesn't get us very far. Usually programs consist of multiple different parts where each can perform a special task and they work together to achive the final goal.
+Many Languages call these parts functions or methods. In MPL one is called a **process**.
 
-Each MPL process relates to a single command chain in Minecraft. Therefor a process can either be **impulse** or **repeat**. The special thing about a process in contrast to the simple scripts we had before is that a process can be called remotely both by the player and by other commandblocks.
+Each MPL process relates to a command chain in Minecraft. Therefor a process can either be **impulse** or **repeat**. The special thing about a process in contrast to the simple scripts we had before is that a process can be called remotely both by the player and by other commandblocks.
 
 The following script defines 2 processes
+```
+process testPow (
+/scoreboard players set base POW 5
+/scoreboard players set exponent POW 2
+/scoreboard players set result POW 1
+start pow
+)
 
+repeat process pow (
+/scoreboard players operation result POW *= base POW
+/scoreboard players remove exponent POW 1
+# This should test for 0 0 once this bug is fixed: https://bugs.mojang.com/browse/MC-97060
+/scoreboard players test exponent POW 1 1
+conditional: stop
+)
+```
 
 WIP ...
