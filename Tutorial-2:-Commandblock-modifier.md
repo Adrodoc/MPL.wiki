@@ -1,6 +1,6 @@
 # Tutorial 2: Commandblock modifier
 In the first Tutorial we learned how to compile and import an application into Minecraft, but we had do manually adjust a few things because we didn't use any MPL-specific Syntax.
-Now we will cover commandblock modifier that specify whether a an _impulse_, _chain_ or _repeat_ commandblock will be generated and whether or not it is _conditional_ or _needs redstone_.
+Now we will cover commandblock modifier that specify whether an _impulse_, _chain_ or _repeat_ commandblock will be generated and whether or not it is _conditional_ or _needs redstone_.
 
 Every command can have 3 modifier in the following order:
 * Mode: can be one of **impulse**, **chain** or **repeat**
