@@ -1,4 +1,4 @@
-In the second tutorial we learned about commandblock modifier that make our life easier, because we don't have to manually ajust the commands. But even with these, we still have to manually set up a scoreboard in order for our counter to work. For our small example it was ok, but as you write bigger programs you will notice, that the installation of a program can get very complicated. Therefor MPL allows you to generated the installation and unistallation with ease.
+In the second tutorial we learned about commandblock modifier that make our life easier, because we don't have to manually ajust the commands. But even with these, we still have to manually set up a scoreboard in order for our counter to work. For our small example it was ok, but as you write bigger programs you will notice, that the installation of a program can get very complicated. Therefor MPL allows you to generated the installation and uninstallation with ease.
 
 The following skript completes our counter of the previous tutorial:
 ```
@@ -6,9 +6,12 @@ install (
   /scoreboard objectives add COUNTER dummy
   /scoreboard objectives setdisplay sidebar COUNTER
 )
+
 uninstall (
   /scoreboard objectives remove COUNTER
 )
+
 repeat: /scoreboard players add @a COUNTER 1
 /scoreboard players set @a[score_COUNTER_min=10] COUNTER 1
 ```
+When we now generate the commands we can see that 2 additional chains have been generated. The lower one is the installation and the upper one the uninstallation.
