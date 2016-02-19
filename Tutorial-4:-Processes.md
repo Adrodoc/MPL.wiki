@@ -1,4 +1,4 @@
-Tutorial 3: Processes
+Tutorial 4: Processes
 
 Beeing able to create a single chain is cool, but it doesn't get us very far. Usually programs consist of multiple different parts where each can perform a special task and they work together to achive the final goal.
 Many Languages call these parts functions or methods. In MPL one is called a **process**.
