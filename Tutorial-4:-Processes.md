@@ -18,7 +18,7 @@ uninstall (
 
 process testPow (
 /scoreboard players set base POW 5
-/scoreboard players set exponent POW 2
+/scoreboard players set exponent POW 3
 /scoreboard players set result POW 1
 start pow
 )
