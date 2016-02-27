@@ -1,6 +1,6 @@
 Tutorial 4: Processes
 
-Beeing able to create a single chain is cool, but it doesn't get us very far. Usually programs consist of multiple different parts where each can perform a special task and they work together to achive the final goal.
+Beeing able to create a single program chain is cool, but it doesn't get us very far. Usually programs consist of multiple different parts where each can perform a special task and they work together to achive the final goal.
 Many Languages call these parts functions or methods. In MPL one is called a **process**.
 
 Each MPL process relates to a command chain in Minecraft. Therefor a process can either be **impulse** or **repeat**. The special thing about a process in contrast to the simple scripts we had before is that a process can be called remotely both by the player and by other commandblocks.
