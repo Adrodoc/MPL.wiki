@@ -64,6 +64,7 @@ I am the other process
 ```
 This is because the process main finished execution in the first gametick and then in the second gametick the other process is started. If you want to wait for another process, for instance because you want to use a result of a calculation you can use the keyword **waitfor**:
 ```
+# start the main process with /execute @e[name=main] ~ ~ ~ setblock ~ ~ ~ redstone_block
 process main (
 /say starting program
 start other
