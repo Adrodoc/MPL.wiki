@@ -1,4 +1,4 @@
-Tutorial 4: Processes
+# Tutorial 4: Processes
 
 Beeing able to create a single program chain is cool, but it doesn't get us very far. Usually programs consist of multiple different parts where each can perform a special task and they work together to achive the final goal.
 Many Languages call these parts functions or methods. In MPL one is called a **process**.
@@ -27,11 +27,18 @@ repeat process pow (
 /scoreboard players operation result POW *= base POW
 /scoreboard players remove exponent POW 1
 # This should test for 0 0 once this bug is fixed: https://bugs.mojang.com/browse/MC-97060
-/scoreboard players test exponent POW 1 1
+/scoreboard players test exponent POW * 1
 conditional: stop
 )
 ```
 Once we install the program we can start the process **testPow** by executing the following command:
 `/execute @e[name=testPow] ~ ~ ~ /setblock ~ ~ ~ redstone_block`
+In the sidebar you should now be able to see the correct result of 125.
+
+You can also manually play around with the scoreboard values and call the process **pow** to calculate different results. To call the process **pow** use this command: `/execute @e[name=pow] ~ ~ ~ /setblock ~ ~ ~ redstone_block`
+
+The keyword **start** is used to start a process of the same program, it can have the modifier: **conditional** or **invert**.
+The keyword **stop** is the counterpart of start and is used to stop a **repeat** process. Like start, stop can have a process identifier (`stop testPow`). If no identifier is specified it stops the current process. Stop can have the same modifer as start.
+
 
 WIP ...
