@@ -5,7 +5,7 @@ Many Languages call these parts functions or methods. In MPL one is called a **p
 
 Each MPL process relates to a command chain in Minecraft. Therefor a process can either be **impulse** or **repeat**. The special thing about a process in contrast to the simple scripts we had before is that a process can be called remotely both by the player and by other commandblocks.
 
-The following script defines 2 processes
+The following script defines 2 processes which can calculate 5 to the power of 3
 ```
 install (
 /scoreboard objectives add POW dummy
@@ -31,5 +31,7 @@ repeat process pow (
 conditional: stop
 )
 ```
+Once we install the program we can start the process **testPow** by executing the following command:
+`/execute @e[name=testPow] ~ ~ ~ /setblock ~ ~ ~ redstone_block`
 
 WIP ...
