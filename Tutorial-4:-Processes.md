@@ -73,6 +73,7 @@ waitfor
 
 process other (
 /say I am the other process
+notify
 )
 ```
 
