@@ -7,6 +7,15 @@ Each MPL process relates to a command chain in Minecraft. Therefor a process can
 
 The following script defines 2 processes
 ```
+install (
+/scoreboard objectives add POW dummy
+/scoreboard objectives setdisplay sidebar POW
+)
+
+uninstall (
+/scoreboard objectives remove POW
+)
+
 process testPow (
 /scoreboard players set base POW 5
 /scoreboard players set exponent POW 2
