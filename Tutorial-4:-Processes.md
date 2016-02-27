@@ -32,15 +32,48 @@ conditional: stop
 )
 ```
 Once we install the program we can start the process **testPow** by executing the following command:
-`/execute @e[name=testPow] ~ ~ ~ /setblock ~ ~ ~ redstone_block`
+`/execute @e[name=testPow] ~ ~ ~ setblock ~ ~ ~ redstone_block`
 In the sidebar you should now be able to see the correct result of 125.
 
-You can also manually play around with the scoreboard values and call the process **pow** to calculate different results. To call the process **pow** use this command: `/execute @e[name=pow] ~ ~ ~ /setblock ~ ~ ~ redstone_block`
+You can also manually play around with the scoreboard values and call the process **pow** to calculate different results. To call the process **pow** use this command: `/execute @e[name=pow] ~ ~ ~ setblock ~ ~ ~ redstone_block`
 
 ***
 
 The keyword **start** is used to start a process of the same program, it can have the modifier: **conditional** or **invert**.
+
 The keyword **stop** is the counterpart of start and is used to stop a **repeat** process. Like start, stop can have a process identifier (`stop testPow`). If no identifier is specified, it stops the current process. Stop can have the same modifer as start.
 
+When calling start for another process it does not start that process immediately. Instead the other process is started 1 gametick later. To illustrate this you can try out the following program:
+```
+# start the main process with /execute @e[name=main] ~ ~ ~ setblock ~ ~ ~ redstone_block
+process main (
+/say starting program
+start other
+/say I am the main process
+)
+
+process other (
+/say I am the other process
+)
+```
+You should see the following output:
+```
+starting program
+I am the main process
+I am the other process
+```
+This is because the process main finished execution in the first gametick and then in the second gametick the other process is started. If you want to wait for another process, for instance because you want to use a result of a calculation you can use the keyword **waitfor**:
+```
+process main (
+/say starting program
+start other
+waitfor
+/say I am the main process
+)
+
+process other (
+/say I am the other process
+)
+```
 
 WIP ...
