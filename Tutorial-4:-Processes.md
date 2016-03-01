@@ -77,5 +77,17 @@ process other (
 notify
 )
 ```
+Bis the output should look different:
+```
+starting program
+I am the other process
+I am the main process
+```
+Do you notice how the two lines in the output are swapped? This program now takes 3 gameticks to run:
+1. The main prozess is started and then stops itself to wait for the other Prozess
+2. Now the other process is started, finishes and tells the main process to continue with execution (via the keyword **notify**
+3. The main process continues and the whole program comes to an und
+
+As you can See, **waitfor** actually just waits for the other process to execute **notify**.
 
 WIP ...
