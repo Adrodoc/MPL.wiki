@@ -5,10 +5,9 @@ Checking for certain conditions is fundamental for any programming language. So 
 if: /testfor
 then (
 /say hi
-)
-else (
+) else (
 /say hi
 )
 ```
-
-
+The main advantage of **if** over the modifier is that several commands can savely depend on one condition.
+If you use a series of conditional commands you are at the risk of failing due to side effects.
