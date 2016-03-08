@@ -12,23 +12,32 @@ then (
 )
 ```
 The main advantage of **if** over the modifier is that several commands can savely depend on one condition. If you use a series of conditional commands you are at the risk of failing due to side effects.
-To better understand this risk look at the following script:
+To better understand this risk look at the following program:
 ```
 install (
-/scoreboard objectives add ZombieKills stat.kill.zombie
+/scoreboard objectives add ZombieKills stat.killEntity.Zombie
 )
 
 uninstall (
 /scoreboard objectives remove ZombieKills
 )
 
+# start: /execute @e[name=startZombieGame] ~ ~ ~ setblock ~ ~ ~ redstone_block
 process startZombieGame (
-/say starting new zombie Challenge
+/say starting new zombie challenge
 /execute @a ~ ~ ~ summon Zombie
+/scoreboard players reset @a ZombieKills
 start testForWinner
+waitfor
+/say the winner is @p[score_ZombieKills_min=1]
 )
 
 repeat process testForWinner (
-
+/testfor @p[score_ZombieKills_min=1]
+conditional: /kill @e[type=Zombie]
+# if no zombies were killed by the previous command, this process will not stop
+conditional: notify
+conditional: stop
 )
-
+```
+This program will start a game with the goal to kill a zombie. After printing out a start message the program summons a zombie at every player. The player that kills it's zombie the fastest wins. This program works fine in multiplayer, but it does not work in singleplayer. The problem is, that the command `/kill @e[type=Zombie]`, which is supposed to clean up the zombies of the loosing players, fails if there is no zombie left. In singleplayer only one zombie is summoned, so once the player kills it to win the game the kill command will fail and the two following conditional commands will not be executed.
