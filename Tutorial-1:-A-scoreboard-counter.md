@@ -4,7 +4,7 @@ For our first application we will create a counter. It should count the positive
 We will use a scoreboard COUNTER to increment the number every tick and display it.
 
 This is our MPL-Code:
-```
+```python
 /scoreboard players add @a COUNTER 1
 /scoreboard players set @a[score_COUNTER_min=10] COUNTER 1
 ```
