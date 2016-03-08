@@ -6,29 +6,29 @@ Many Languages call these parts functions or methods. In MPL one is called a **p
 Each MPL process relates to a command chain in Minecraft. Therefor a process can either be **impulse** or **repeat**. The special thing about a process in contrast to the simple scripts we had before is that a process can be called remotely both by the player and by other commandblocks.
 
 The following script defines 2 processes which can calculate 5 to the power of 3
-```
+```python
 install (
-/scoreboard objectives add POW dummy
-/scoreboard objectives setdisplay sidebar POW
+  /scoreboard objectives add POW dummy
+  /scoreboard objectives setdisplay sidebar POW
 )
 
 uninstall (
-/scoreboard objectives remove POW
+  /scoreboard objectives remove POW
 )
 
 process testPow (
-/scoreboard players set base POW 5
-/scoreboard players set exponent POW 3
-/scoreboard players set result POW 1
-start pow
+  /scoreboard players set base POW 5
+  /scoreboard players set exponent POW 3
+  /scoreboard players set result POW 1
+  start pow
 )
 
 repeat process pow (
-/scoreboard players operation result POW *= base POW
-/scoreboard players remove exponent POW 1
-# This should test for 0 0 once this bug is fixed: https://bugs.mojang.com/browse/MC-97060
-/scoreboard players test exponent POW * 1
-conditional: stop
+  /scoreboard players operation result POW *= base POW
+  /scoreboard players remove exponent POW 1
+  # This should test for 0 0 once this bug is fixed: https://bugs.mojang.com/browse/MC-97060
+  /scoreboard players test exponent POW * 1
+  conditional: stop
 )
 ```
 Once we install the program we can start the process **testPow** by executing the following command:
@@ -46,16 +46,16 @@ The keyword **stop** is the counterpart of start and is used to stop a **repeat*
 ## Timing and Synchronisation
 
 When calling start for another process it does not start that process immediately. Instead the other process is started 1 gametick later. To illustrate this you can try out the following program:
-```
-# start the main process with /execute @e[name=main] ~ ~ ~ setblock ~ ~ ~ redstone_block
+```python
+# start the main process with: /execute @e[name=main] ~ ~ ~ setblock ~ ~ ~ redstone_block
 process main (
-/say starting program
-start other
-/say I am the main process
+  /say starting program
+  start other
+  /say I am the main process
 )
 
 process other (
-/say I am the other process
+  /say I am the other process
 )
 ```
 You should see the following output:
@@ -65,19 +65,18 @@ I am the main process
 I am the other process
 ```
 This is because the process main finished execution in the first gametick and then in the second gametick the other process is started. If you want to wait for another process, for instance because you want to use a result of a calculation you can use the keyword **waitfor**:
-```
-# start the main process with /execute @e[name=main] ~ ~ ~ setblock ~ ~ ~ redstone_block
+```python
+# start the main process with: /execute @e[name=main] ~ ~ ~ setblock ~ ~ ~ redstone_block
 process main (
-/say starting program
-start other
-waitfor
-/say I am the main process
+  /say starting program
+  start other
+  waitfor
+  /say I am the main process
 )
 
 process other (
-/say I am the other process
-notify
-)
+  /say I am the other process
+  notify
 ```
 Now the output should look different:
 ```
