@@ -92,4 +92,45 @@ Do you notice how the two lines in the output are swapped? This program now take
 
 As you can see, **waitfor** actually just waits for the other process to execute **notify**.
 
+***
+
+Similar to _start_ and _stop_, both **waitfor** and **notify** can have the modifier **conditional** and **invert** for extra control over the execution flow.
+
+If the condition of a conditional waitfor is not successful, the program will just continue instead of waiting for the other process. Here is an example program:
+
+```python
+# Tag yourself as the winner: /scoreboard players tag @p add winner
+# Remove winner tag from yourself: /scoreboard players tag @p remove winner
+# Start main: /execute @e[name=main] ~ ~ ~ /setblock ~ ~ ~ redstone_block
+
+process main (
+  /say starting program
+  /testfor @p[tag=winner]
+  conditional: start calculateWinningScore
+  conditional: waitfor
+  /say main process finished
+)
+
+process calculateWinningScore (
+  /say starting calculation
+  # Imagine a complicated calculation here
+  notify
+)
+```
+If there is a player with the tag winner the output is:
+```
+starting program
+starting calculation
+main process finished
+```
+If there is no winner it is:
+```
+starting program
+main process finished
+```
+In both cases the end of the main process is reached.
+
+If you want to 
+
+
 # WIP ...
