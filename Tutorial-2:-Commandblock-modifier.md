@@ -7,7 +7,7 @@ Every command can have 3 modifier in the following order:
 * Conditional: can be **unconditional**, **conditional** or **invert**
 * Redstone: can be **needs redstone** or **always active**
 
-With this we can now ajust our counter of the first tutorial, so we don't have to set the the first command to be repeating:
+With this we can now ajust our counter of the first tutorial, so we don't have to manually set the the first command to be repeating:
 ```python
 repeat: /scoreboard players add @a COUNTER 1
 /scoreboard players set @a[score_COUNTER_min=10] COUNTER 1
