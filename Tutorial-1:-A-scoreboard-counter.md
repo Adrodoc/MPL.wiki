@@ -1,7 +1,7 @@
 # Tutorial 1: A scoreboard counter
 
 For our first application we will create a counter. It should count the positive integers from 1 to 9.
-We will use a scoreboard COUNTER to increment the number every tick and display it.
+We will use a dummy scoreboard COUNTER to increment the number every tick and display it. For information on Minecraft's scoreboard system visit the [Minecraft Wiki](http://minecraft.gamepedia.com/Scoreboard).
 
 This is our MPL-Code:
 ```python
