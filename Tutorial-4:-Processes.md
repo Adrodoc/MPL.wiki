@@ -39,7 +39,7 @@ You can also manually play around with the scoreboard values and call the proces
 
 ***
 
-The keyword **start** (`start myProcess`) is used to start a process of the same program, it can have the modifier: **conditional** or **invert**.
+The keyword **start** (`start myProcess`) is used to start a process of the same program, it can have the modifier **conditional** or **invert**.
 
 The keyword **stop** is the counterpart of start and is used to stop a **repeat** process. Like start, stop can have a process identifier (`stop myProcess`). If no identifier is specified, it stops the current process. Stop can have the same modifer as start.
 
@@ -86,7 +86,7 @@ I am the main process
 ```
 Do you notice how the two lines in the output are swapped? This program now takes 3 gameticks to run:
 
-1. The main prozess is started and then stops itself to wait for the other prozess
+1. The main process is started and then stops itself to wait for the other prozess
 2. Now the other process is started, finishes and tells the main process to continue with execution (via the keyword **notify**
 3. The main process continues and the whole program comes to an end
 
@@ -94,9 +94,9 @@ As you can see, **waitfor** actually just waits for the other process to execute
 
 ***
 
-Similar to _start_ and _stop_, both **waitfor** and **notify** can have the modifier **conditional** and **invert** for extra control over the execution flow.
+Similar to _start_ and _stop_, both **waitfor** and **notify** can have the modifier **conditional** or **invert** for extra control over the execution flow.
 
-If the condition of a conditional waitfor is not successful, the program will just continue instead of waiting for the other process. Here is an example program:
+If the condition of a conditional waitfor is not met, the program will just continue instead of waiting for the other process. Here is an example program:
 
 ```python
 # Tag yourself as the winner: /scoreboard players tag @p add winner
@@ -108,6 +108,7 @@ process main (
   /testfor @p[tag=winner]
   conditional: start calculateWinningScore
   conditional: waitfor
+  /say code after waitfor
   /say main process finished
 )
 
@@ -121,16 +122,33 @@ If there is a player with the tag winner the output is:
 ```
 starting program
 starting calculation
+code after waitfor
 main process finished
 ```
 If there is no winner it is:
 ```
 starting program
+code after waitfor
 main process finished
 ```
-In both cases the end of the main process is reached.
+In both cases the code after the waitfor keyword is reached.
 
-If you want to 
+If you don't want the code after a conditional waitfor to be reached, if the condition is not met, you have to move it into the other process:
+```python
+process main (
+  /say starting program
+  /testfor @p[tag=winner]
+  conditional: start calculateWinningScore
+  conditional: waitfor
+  /say main process finished
+)
 
+process calculateWinningScore (
+  /say starting calculation
+  # Imagine a complicated calculation here
+  /say code after waitfor
+  notify
+)
+```
 
 # WIP ...
