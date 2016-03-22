@@ -4,7 +4,7 @@ Now we will cover commandblock modifier that specify whether an _impulse_, _chai
 
 Every command can have 3 modifier in the following order:
 * Mode: can be one of **impulse**, **chain** or **repeat**
-* Conditional: can be one of **always active**, **conditional** or **invert**
+* Conditional: can be one of **unconditional**, **conditional** or **invert**
 * Redstone: can be one of **needs redstone** or **always active**
 
 With this we can now ajust our counter of the first tutorial, so we don't have to set the the first command to be repeating:
