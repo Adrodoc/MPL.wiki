@@ -39,7 +39,7 @@ You can also manually play around with the scoreboard values and call the proces
 
 ***
 
-The keyword **start** is used to start a process of the same program, it can have the modifier: **conditional** or **invert**.
+The keyword **start** (` start pow`) is used to start a process of the same program, it can have the modifier: **conditional** or **invert**.
 
 The keyword **stop** is the counterpart of start and is used to stop a **repeat** process. Like start, stop can have a process identifier (`stop testPow`). If no identifier is specified, it stops the current process. Stop can have the same modifer as start.
 
