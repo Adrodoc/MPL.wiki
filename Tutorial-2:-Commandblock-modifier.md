@@ -26,3 +26,5 @@ Note that:
 * The default _redstone_ value is **always active** for **chain** commands and **needs redstone** for **impulse** and **repeat**
 
 The invert modifier works exactly like a conditional command, but in reverse. It will only activate when the previous command did not succeed. Because the _/say_ command is always successful when the condition is met, the invert of the last example depends on the _/execute ... /testfor_ command.
+
+Our counter from the first tutorial is still not complete. In [[Tutorial 3: Installation]] we will learn how to automatically create the scoreboards for our program.
