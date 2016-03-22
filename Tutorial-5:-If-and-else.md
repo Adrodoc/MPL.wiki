@@ -15,7 +15,7 @@ You can invert the condition like this:
 ```python
 if not: /testfor
 then (
-  …
+  ...
 )
 ```
 
