@@ -18,6 +18,8 @@ then (
   ...
 )
 ```
+(Parts of the following are not implemented yet)
+The then and and else parts may contain any expressions including **start**, **stop**, **waitfor**, **notify** and **intercept**. Nested if statements are also allowed.
 
 ## The difference between if and multiple conditionals
 The main advantage of **if** over the **conditional** and **invert** modifier is that several commands can savely depend on one condition. If you use a series of conditional commands you are at the risk of failing due to side effects.
