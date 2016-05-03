@@ -18,7 +18,7 @@ then (
   ...
 )
 ```
-(Parts of the following are not implemented yet)
+**(Parts of the following are not implemented yet)**
 The then and else parts may contain any expressions including **start**, **stop**, **waitfor**, **notify** and **intercept**. Nested if statements are also allowed.
 
 ## The difference between if and multiple conditionals
