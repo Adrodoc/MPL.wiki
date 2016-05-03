@@ -87,7 +87,7 @@ I am the main process
 Do you notice how the two lines in the output are swapped? This program now takes 3 gameticks to run:
 
 1. The main process is started and then stops itself to wait for the other prozess
-2. Now the other process is started, finishes and tells the main process to continue with execution (via the keyword **notify**
+2. Now the other process is started, finishes and tells the main process to continue with execution (via the keyword **notify**)
 3. The main process continues and the whole program comes to an end
 
 As you can see, **waitfor** actually just waits for the other process to execute **notify**.
