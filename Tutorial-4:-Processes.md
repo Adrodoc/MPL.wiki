@@ -131,9 +131,9 @@ starting program
 code after waitfor
 main process finished
 ```
-In both cases the code after the waitfor keyword is reached.
+In both cases the code after **waitfor** is reached.
 
-If you don't want the code after a conditional waitfor to be reached, if the condition is not met, you have to move it into the other process:
+If you don't want the code after a conditional waitfor to be reached, if the condition is not met, you have to move that code into the other process:
 ```python
 process main (
   /say starting program
