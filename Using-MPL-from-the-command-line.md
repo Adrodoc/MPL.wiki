@@ -1,0 +1,38 @@
+# Using MPL from the command line
+
+The MPL compiler can not only be used from the GUI of the built in IDE, but also from the command line.
+This can be done by running the MPL jar file from the command line with additional arguments:
+
+`java -jar MPL-version.jar <options> <src-file>`
+
+You can for example run `java -jar MPL-version.jar --help` to get more information on the possible options:
+```
+Usage: java -jar MPL.jar <options> <src-file>
+where possible options include:
+  -h | --help                                   Print information about the commandline usage
+  -c | --option <option1>[,<option2>...]        Specify compiler options; for instance: debug or transmitter
+  -o | --output <path>                          Specify an output file (defaults to stdout)
+  -t | --type schematic|command|filter          Specify the output type (defaults to schematic)
+```
+
+## Options
+
+### -c | --option
+With this option you can specify additional compiler options. Currently there are two options:
+* debug - see [[Debugging MPL]]
+* transmitter - this option tells the compiler to use redstone blocks instead of the nbt _auto_
+
+You can use both options like this: `java -jar MPL-version.jar -c debug,transmitter`
+
+### -o | --output
+With this option you can specify the output file. By default the output will be printed to standard out.
+
+Example: `java -jar MPL-version.jar -o testFile.schematic`
+
+### -t | --type
+With this option you can specify the output type. Currently there are three options:
+* schematic - Creates a [schematic file](http://minecraft.gamepedia.com/Schematic_file_format). This is the default type
+* command - Creates a command that can be used to generate the structure from a command block
+* filter - Creates a python file that can be used as an MCEdit filter
+
+Example: `java -jar MPL-version.jar -t command`
