@@ -19,8 +19,8 @@ where possible options include:
 
 ### -c | --option
 With this option you can specify additional compiler options. Currently there are two options:
-* debug - see [[Debugging MPL]]
-* transmitter - this option tells the compiler to use redstone blocks instead of the nbt _auto_
+* **debug** - see [[Debugging MPL]]
+* **transmitter** - this option tells the compiler to use redstone blocks instead of the nbt _auto_
 
 You can use both options like this: `java -jar MPL-version.jar -c debug,transmitter`
 
@@ -31,8 +31,8 @@ Example: `java -jar MPL-version.jar -o testFile.schematic`
 
 ### -t | --type
 With this option you can specify the output type. Currently there are three options:
-* schematic - Creates a [schematic file](http://minecraft.gamepedia.com/Schematic_file_format). This is the default type
-* command - Creates a command that can be used to generate the structure from a command block
-* filter - Creates a python file that can be used as an MCEdit filter
+* **schematic** - Creates a [schematic file](http://minecraft.gamepedia.com/Schematic_file_format). This is the default type
+* **command** - Creates a command that can be used to generate the structure from a command block
+* **filter** - Creates a python file that can be used as an MCEdit filter
 
 Example: `java -jar MPL-version.jar -t command`
