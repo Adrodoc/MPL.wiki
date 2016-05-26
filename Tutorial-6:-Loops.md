@@ -16,16 +16,17 @@ repeat (
   /say I am beeing repeated
   /say me too!
 )
-while: /testfor
+do while: /testfor
 ```
 
-Maybe:
 ```python
 repeat (
   /say I am beeing repeated
   /say me too!
 )
 ```
+
+Maybe:
 
 ```python
 for current in @e[tag=param]
