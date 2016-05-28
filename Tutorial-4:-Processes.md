@@ -35,7 +35,7 @@ Once we install the program we can start the process `testPow` by executing the 
 `/execute @e[name=testPow] ~ ~ ~ setblock ~ ~ ~ redstone_block`.
 In the sidebar you should now be able to see the correct result of 125.
 
-You can also manually play around with the scoreboard values and call the process **pow** to calculate different results. To call the process `pow` use this command: `/execute @e[name=pow] ~ ~ ~ setblock ~ ~ ~ redstone_block`
+You can also manually play around with the scoreboard values and call the process `pow` to calculate different results. To call the process `pow` use this command: `/execute @e[name=pow] ~ ~ ~ setblock ~ ~ ~ redstone_block`
 
 ***
 
@@ -132,7 +132,7 @@ starting program
 code after waitfor
 main process finished
 ```
-In both cases the code after **waitfor** is reached.
+In both cases the code after _waitfor_ is reached.
 
 If you don't want the code after a conditional waitfor to be reached, if the condition is not met, you have to move that code into the other process:
 ```python
