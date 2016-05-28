@@ -1,9 +1,9 @@
 # Tutorial 4: Processes
 
 Beeing able to create a single program chain is cool, but it doesn't get us very far. Usually programs consist of multiple different parts where each can perform a special task and they work together to achive the final goal.
-Many Languages call these parts functions or methods. In MPL one is called a **process**.
+Many Languages call these parts functions or methods. In MPL one is called a _process_.
 
-Each MPL process relates to a command chain in Minecraft. Therefor a process can either be **impulse** or **repeat**. The special thing about a process in contrast to the simple scripts we had before is that a process can be called remotely both by the player and by other commandblocks.
+Each MPL process relates to a command chain in Minecraft. Therefor a process can either be _impulse_ or _repeat_. The special thing about a process in contrast to the simple scripts we had before is that a process can be called remotely both by the player and by other commandblocks.
 
 The following script defines 2 processes which can calculate 5 to the power of 3
 ```python
@@ -31,21 +31,21 @@ repeat process pow (
   conditional: stop
 )
 ```
-Once we install the program we can start the process **testPow** by executing the following command:
+Once we install the program we can start the process `testPow` by executing the following command:
 `/execute @e[name=testPow] ~ ~ ~ setblock ~ ~ ~ redstone_block`.
 In the sidebar you should now be able to see the correct result of 125.
 
-You can also manually play around with the scoreboard values and call the process **pow** to calculate different results. To call the process **pow** use this command: `/execute @e[name=pow] ~ ~ ~ setblock ~ ~ ~ redstone_block`
+You can also manually play around with the scoreboard values and call the process **pow** to calculate different results. To call the process `pow` use this command: `/execute @e[name=pow] ~ ~ ~ setblock ~ ~ ~ redstone_block`
 
 ***
 
-The keyword **start** (`start myProcess`) is used to start a process of the same program, it can have the modifier **conditional** or **invert**.
+The keyword _start_ (`start myProcess`) is used to start a process of the same program, it can have the modifier _conditional_ or _invert_.
 
-The keyword **stop** is the counterpart of start and is used to stop a **repeat** process. Like start, stop can have a process identifier (`stop myProcess`). If no identifier is specified, it stops the current process. Stop can have the same modifer as start.
+The keyword _stop_ is the counterpart of start and is used to stop a _repeat_ process. Like _start_, _stop_ can have a process identifier (`stop myProcess`). If no identifier is specified, it stops the current process. _Stop_ can have the same modifer as _start_.
 
 ## Timing and Synchronisation
 
-When calling start for another process it does not start that process immediately. Instead the other process is started 1 gametick later. To illustrate this you can try out the following program:
+When calling _start_ for another process it does not start that process immediately. Instead the other process is started 1 gametick later. To illustrate this you can try out the following program:
 ```python
 # start the main process with: /execute @e[name=main] ~ ~ ~ setblock ~ ~ ~ redstone_block
 process main (
@@ -64,7 +64,7 @@ starting program
 I am the main process
 I am the other process
 ```
-This is because the process main finished execution in the first gametick and then in the second gametick the other process is started. If you want to wait for another process, for instance because you want to use a result of a calculation you can use the keyword **waitfor**:
+This is because the process main finished execution in the first gametick and then in the second gametick the other process is started. If you want to wait for another process, for instance because you want to use a result of a calculation you can use the keyword _waitfor_:
 ```python
 # start the main process with: /execute @e[name=main] ~ ~ ~ setblock ~ ~ ~ redstone_block
 process main (
@@ -87,15 +87,15 @@ I am the main process
 Do you notice how the two lines in the output are swapped? This program now takes 3 gameticks to run:
 
 1. The main process is started and then stops itself to wait for the other prozess
-2. Now the other process is started, finishes and tells the main process to continue with execution (via the keyword **notify**)
+2. Now the other process is started, finishes and tells the main process to continue with execution (via the keyword _notify_)
 3. The main process continues and the whole program comes to an end
 
-As you can see, **waitfor** actually just waits for the other process to execute **notify**. It is eqivalent to writing `waitfor notify other`. 
+As you can see, _waitfor_ actually just waits for the other process to execute _notify_. It is eqivalent to writing `waitfor notify other`. 
 You can also wait for a process to be started via `waitfor other`.
 
 ***
 
-Similar to _start_ and _stop_, both **waitfor** and **notify** can have the modifier **conditional** or **invert** for extra control over the execution flow.
+Similar to _start_ and _stop_, both _waitfor_ and _notify_ can have the modifier _conditional_ or _invert_ for extra control over the execution flow.
 
 If the condition of a conditional waitfor is not met, the program will just continue instead of waiting for the other process. Here is an example program:
 
