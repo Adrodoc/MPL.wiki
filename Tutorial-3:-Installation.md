@@ -4,14 +4,14 @@ In the second tutorial we learned about commandblock modifier that make our life
 
 The following script completes our counter of the previous tutorials:
 ```python
-install (
+install {
   /scoreboard objectives add COUNTER dummy
   /scoreboard objectives setdisplay sidebar COUNTER
-)
+}
 
-uninstall (
+uninstall {
   /scoreboard objectives remove COUNTER
-)
+}
 
 repeat: /scoreboard players add @a COUNTER 1
 /scoreboard players set @a[score_COUNTER_min=10] COUNTER 1
