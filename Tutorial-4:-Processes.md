@@ -134,7 +134,7 @@ main process finished
 ```
 In both cases the code after _waitfor_ is reached.
 
-If you don't want the code after a conditional waitfor to be reached, if the condition is not met, you have to move that code into the other process:
+If you don't want the code after a conditional waitfor to be reached, when the condition is not met, you have to move that code into the other process:
 ```python
 process main (
   /say starting program
@@ -151,5 +151,4 @@ process calculateWinningScore (
   notify
 )
 ```
-
-# WIP ...
+Now that you know the basics of modifier and process interaction, we will focus on some higher level language features. For that let's look at [[Tutorial 5: If and else]].
