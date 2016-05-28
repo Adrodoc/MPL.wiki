@@ -7,29 +7,29 @@ Each MPL process relates to a command chain in Minecraft. Therefor a process can
 
 The following script defines 2 processes which can calculate 5 to the power of 3
 ```python
-install (
+install {
   /scoreboard objectives add POW dummy
   /scoreboard objectives setdisplay sidebar POW
-)
+}
 
-uninstall (
+uninstall {
   /scoreboard objectives remove POW
-)
+}
 
-process testPow (
+process testPow {
   /scoreboard players set base POW 5
   /scoreboard players set exponent POW 3
   /scoreboard players set result POW 1
   start pow
-)
+}
 
-repeat process pow (
+repeat process pow {
   /scoreboard players operation result POW *= base POW
   /scoreboard players remove exponent POW 1
   # This should test for 0 0 once this bug is fixed: https://bugs.mojang.com/browse/MC-97060
   /scoreboard players test exponent POW * 1
   conditional: stop
-)
+}
 ```
 Once we install the program we can start the process `testPow` by executing the following command:
 `/execute @e[name=testPow] ~ ~ ~ setblock ~ ~ ~ redstone_block`.
@@ -48,15 +48,15 @@ The keyword _stop_ is the counterpart of start and is used to stop a _repeat_ pr
 When calling _start_ for another process it does not start that process immediately. Instead the other process is started 1 gametick later. To illustrate this you can try out the following program:
 ```python
 # start the main process with: /execute @e[name=main] ~ ~ ~ setblock ~ ~ ~ redstone_block
-process main (
+process main {
   /say starting program
   start other
   /say I am the main process
-)
+}
 
-process other (
+process other {
   /say I am the other process
-)
+}
 ```
 You should see the following output:
 ```
@@ -67,16 +67,17 @@ I am the other process
 This is because the process main finished execution in the first gametick and then in the second gametick the other process is started. If you want to wait for another process, for instance because you want to use a result of a calculation you can use the keyword _waitfor_:
 ```python
 # start the main process with: /execute @e[name=main] ~ ~ ~ setblock ~ ~ ~ redstone_block
-process main (
+process main {
   /say starting program
   start other
   waitfor
   /say I am the main process
-)
+}
 
-process other (
+process other {
   /say I am the other process
   notify
+}
 ```
 Now the output should look different:
 ```
@@ -104,20 +105,20 @@ If the condition of a conditional waitfor is not met, the program will just cont
 # Remove winner tag from yourself: /scoreboard players tag @p remove winner
 # Start main: /execute @e[name=main] ~ ~ ~ /setblock ~ ~ ~ redstone_block
 
-process main (
+process main {
   /say starting program
   /testfor @p[tag=winner]
   conditional: start calculateWinningScore
   conditional: waitfor
   /say code after waitfor
   /say main process finished
-)
+}
 
-process calculateWinningScore (
+process calculateWinningScore {
   /say starting calculation
   # Imagine a complicated calculation here
   notify
-)
+}
 ```
 If there is a player with the tag winner the output is:
 ```
@@ -136,19 +137,19 @@ In both cases the code after _waitfor_ is reached.
 
 If you don't want the code after a conditional waitfor to be reached, when the condition is not met, you have to move that code into the other process:
 ```python
-process main (
+process main {
   /say starting program
   /testfor @p[tag=winner]
   conditional: start calculateWinningScore
   conditional: waitfor
   /say main process finished
-)
+}
 
-process calculateWinningScore (
+process calculateWinningScore {
   /say starting calculation
   # Imagine a complicated calculation here
   /say code after waitfor
   notify
-)
+}
 ```
 Now that you know the basics of modifier and process interaction, we will focus on some higher level language features. For that let's look at [[Tutorial 5: If and else]].
