@@ -30,8 +30,9 @@ With this option you can specify the output file. By default the output will be 
 Example: `java -jar MPL-version.jar -o testFile.schematic`
 
 ### -t | --type
-With this option you can specify the output type. Currently there are three options:
-* **schematic** - Creates a [schematic file](http://minecraft.gamepedia.com/Schematic_file_format). This is the default type
+With this option you can specify the output type. Currently there are four options:
+* **structure** - Creates a [structure file](http://minecraft.gamepedia.com/Structure_block_file_format) that can be imported using a [structure block](http://minecraft.gamepedia.com/Structure_Block). This is the default type
+* **schematic** - Creates a [schematic file](http://minecraft.gamepedia.com/Schematic_file_format)
 * **command** - Creates a command that can be used to generate the structure from a command block
 * **filter** - Creates a python file that can be used as an MCEdit filter
 
