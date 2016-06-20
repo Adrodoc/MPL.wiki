@@ -12,7 +12,7 @@ where possible options include:
   -h | --help                                   Print information about the commandline usage
   -c | --option <option1>[,<option2>...]        Specify compiler options; for instance: debug or transmitter
   -o | --output <path>                          Specify an output file (defaults to stdout)
-  -t | --type schematic|command|filter          Specify the output type (defaults to schematic)
+  -t | --type schematic|command|filter          Specify the output type (defaults to structure)
 ```
 
 ## Options
