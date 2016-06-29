@@ -20,6 +20,7 @@ where possible options include:
 ### -c | --option
 With this option you can specify additional compiler options. Currently there are two options:
 * **debug** - see [[Debugging MPL]]
+* **delete-on-uninstall** delete all command blocks after uninstalling
 * **transmitter** - this option tells the compiler to use redstone blocks instead of the nbt _auto_
 
 You can use both options like this: `java -jar MPL-version.jar -c debug,transmitter`
