@@ -6,7 +6,7 @@ Many Languages call these parts functions or methods. In MPL one is called a _pr
 Each MPL process relates to a command chain in Minecraft. Therefor a process can either be _impulse_ or _repeat_. The special thing about a process in contrast to the simple scripts we had before is that a process can be called remotely both by the player and by other commandblocks.
 
 The following script defines 2 processes which can calculate 5 to the power of 3
-```python
+```groovy
 install {
   /scoreboard objectives add POW dummy
   /scoreboard objectives setdisplay sidebar POW
@@ -26,7 +26,7 @@ process testPow {
 repeat process pow {
   /scoreboard players operation result POW *= base POW
   /scoreboard players remove exponent POW 1
-  # This should test for 0 0 once this bug is fixed: https://bugs.mojang.com/browse/MC-97060
+  // This should test for 0 0 once this bug is fixed: https://bugs.mojang.com/browse/MC-97060
   /scoreboard players test exponent POW * 1
   conditional: stop
 }
@@ -46,8 +46,8 @@ The keyword _stop_ is the counterpart of start and is used to stop a _repeat_ pr
 ## Timing and Synchronisation
 
 When calling _start_ for another process it does not start that process immediately. Instead the other process is started 1 gametick later. To illustrate this you can try out the following program:
-```python
-# start the main process with: /execute @e[name=main] ~ ~ ~ setblock ~ ~ ~ redstone_block
+```groovy
+// start the main process with: /execute @e[name=main] ~ ~ ~ setblock ~ ~ ~ redstone_block
 process main {
   /say starting program
   start other
@@ -65,8 +65,8 @@ I am the main process
 I am the other process
 ```
 This is because the process main finished execution in the first gametick and then in the second gametick the other process is started. If you want to wait for another process, for instance because you want to use a result of a calculation you can use the keyword _waitfor_:
-```python
-# start the main process with: /execute @e[name=main] ~ ~ ~ setblock ~ ~ ~ redstone_block
+```groovy
+// start the main process with: /execute @e[name=main] ~ ~ ~ setblock ~ ~ ~ redstone_block
 process main {
   /say starting program
   start other
@@ -100,10 +100,10 @@ Similar to _start_ and _stop_, both _waitfor_ and _notify_ can have the modifier
 
 If the condition of a conditional waitfor is not met, the program will just continue instead of waiting for the other process. Here is an example program:
 
-```python
-# Tag yourself as the winner: /scoreboard players tag @p add winner
-# Remove winner tag from yourself: /scoreboard players tag @p remove winner
-# Start main: /execute @e[name=main] ~ ~ ~ /setblock ~ ~ ~ redstone_block
+```groovy
+// Tag yourself as the winner: /scoreboard players tag @p add winner
+// Remove winner tag from yourself: /scoreboard players tag @p remove winner
+// Start main: /execute @e[name=main] ~ ~ ~ /setblock ~ ~ ~ redstone_block
 
 process main {
   /say starting program
@@ -116,7 +116,7 @@ process main {
 
 process calculateWinningScore {
   /say starting calculation
-  # Imagine a complicated calculation here
+  // Imagine a complicated calculation here
   notify
 }
 ```
@@ -136,7 +136,7 @@ main process finished
 In both cases the code after _waitfor_ is reached.
 
 If you don't want the code after a conditional waitfor to be reached, when the condition is not met, you have to move that code into the other process:
-```python
+```groovy
 process main {
   /say starting program
   /testfor @p[tag=winner]
@@ -147,7 +147,7 @@ process main {
 
 process calculateWinningScore {
   /say starting calculation
-  # Imagine a complicated calculation here
+  // Imagine a complicated calculation here
   /say code after waitfor
   notify
 }
