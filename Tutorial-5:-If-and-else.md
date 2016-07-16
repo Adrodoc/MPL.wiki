@@ -1,7 +1,7 @@
 # Tutorial 5: If and else
 
 Checking for certain conditions is fundamental for any programming language. So far we can do this with the [[commandblock modifier|Tutorial 2: Commandblock modifier]] _conditional_ and _invert_. For more convenience MPL also supports _if_- and _else_-expressions. The syntax looks like this:
-```python
+```groovy
 if: /testfor
 then {
   /say then part
@@ -12,7 +12,7 @@ then {
 }
 ```
 You can invert the condition like this:
-```python
+```groovy
 if not: /testfor
 then {
   ...
@@ -23,7 +23,7 @@ The then and else parts may contain any expressions like _start_, _stop_ and _wh
 ## The difference between if and multiple conditionals
 The main advantage of _if_ over the _conditional_ and _invert_ modifier is that several commands can savely depend on one condition. If you use a series of conditional commands you are at the risk of failing due to side effects.
 To better understand this risk look at the following program:
-```python
+```groovy
 install {
   /scoreboard objectives add ZombieKills stat.killEntity.Zombie
 }
@@ -32,7 +32,7 @@ uninstall {
   /scoreboard objectives remove ZombieKills
 }
 
-# start: /execute @e[name=startZombieGame] ~ ~ ~ setblock ~ ~ ~ redstone_block
+// start: /execute @e[name=startZombieGame] ~ ~ ~ setblock ~ ~ ~ redstone_block
 process startZombieGame {
   /say starting new zombie challenge
   /execute @a ~ ~ ~ summon Zombie
@@ -45,7 +45,7 @@ process startZombieGame {
 repeat process testForWinner {
   /testfor @p[score_ZombieKills_min=1]
   conditional: /kill @e[type=Zombie]
-  # if no zombies were killed by the previous command, this process will not stop
+  // if no zombies were killed by the previous command, this process will not stop
   conditional: notify
   conditional: stop
 }
@@ -54,7 +54,7 @@ This program will start a game with the goal to kill a zombie. After printing ou
 When using an _if_ expression this does not happen, because every command in the _then_ part only depends on the condition, not on the previous command. You can still make the commands in the _then_ part _conditional_ or _invert_ if you want that behaviour.
 
 The correct way to implement the `testForWinner` process looks like this:
-```python
+```groovy
 repeat process testForWinner {
   if: /testfor @p[score_ZombieKills_min=1]
   then {
@@ -65,7 +65,7 @@ repeat process testForWinner {
 }
 ```
 By the way, the following implementation behaves exactly like the original **incorrect** one:
-```python
+```groovy
 repeat process testForWinner {
   if: /testfor @p[score_ZombieKills_min=1]
   then {
