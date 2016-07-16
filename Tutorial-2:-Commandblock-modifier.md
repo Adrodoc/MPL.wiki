@@ -8,13 +8,13 @@ Every command can have 3 modifier in the following order:
 * Redstone: can be **needs redstone** or **always active**
 
 With this we can now ajust our counter of the first tutorial, so we don't have to manually set the the first command to be repeating:
-```python
+```groovy
 repeat: /scoreboard players add @a COUNTER 1
 /scoreboard players set @a[score_COUNTER_min=10] COUNTER 1
 ```
 
 Here is another example that will print "sandstone" whenever a player steps on sandstone. Otherwise it will print "not sandstone":
-```python
+```groovy
 repeat, always active: /execute @a ~ ~ ~ /testforblock ~ ~-1 ~ sandstone
 conditional: /say sandstone
 invert: /say not sandstone
