@@ -2,10 +2,13 @@
 
 Beeing able to create a single program chain is cool, but it doesn't get us very far. Usually programs consist of multiple different parts where each can perform a special task and they work together to achive the final goal.
 Many languages call these parts functions or methods. In MPL one is called a _process_.
+In MPL there are two different types of processes: `remote` and `inline`.
 
-Each MPL process relates to a command chain in Minecraft. Therefor a process can either be _impulse_ or _repeat_. The special thing about a process in contrast to the simple scripts we had before is that a process can be called remotely both by the player and by other command blocks.
+## Remote Process
 
-The following program defines 2 processes which can calculate 5 to the power of 3
+Each remote process relates to a command chain in Minecraft. Therefor a remote process can either be _impulse_ or _repeat_. The special thing about remote processes in contrast to the simple scripts we had before is that they can be called remotely both by the player and by other command blocks.
+
+The following program defines 2 remote processes which can calculate 5 to the power of 3
 ```groovy
 install {
   /scoreboard objectives add POW dummy
@@ -39,7 +42,7 @@ You can also manually play around with the scoreboard values and call the proces
 
 ***
 
-The keyword _start_ (`start myProcess`) is used to start a process of the same program, it can have the modifier _conditional_ or _invert_.
+The keyword _start_ (`start myProcess`) is used to start a process, it can only have _conditional_ modifier (_conditional_ or _invert_).
 
 The keyword _stop_ is the counterpart of start and is used to stop a _repeat_ process. Like _start_, _stop_ can have a process identifier (`stop myProcess`). If no identifier is specified, it stops the current process. _Stop_ can have the same modifer as _start_.
 
@@ -48,13 +51,13 @@ The keyword _stop_ is the counterpart of start and is used to stop a _repeat_ pr
 When calling _start_ for another process it does not start that process immediately. Instead the other process is started 1 gametick later. To illustrate this you can try out the following program:
 ```groovy
 // start the main process with: /execute @e[name=main] ~ ~ ~ setblock ~ ~ ~ redstone_block
-process main {
+impulse process main {
   /say starting program
   start other
   /say I am the main process
 }
 
-process other {
+impulse process other {
   /say I am the other process
 }
 ```
@@ -64,7 +67,7 @@ starting program
 I am the main process
 I am the other process
 ```
-This is because the process main finished execution in the first gametick and then in the second gametick the other process is started. If you want to wait for another process, for instance because you want to use a result of a calculation you can use the keyword _waitfor_:
+This is because the process "main" finished execution in the first gametick and then in the second gametick the other process is started. If you want to wait for another process, for instance because you want to use a result of a calculation you can use the keyword _waitfor_:
 ```groovy
 // start the main process with: /execute @e[name=main] ~ ~ ~ setblock ~ ~ ~ redstone_block
 process main {
