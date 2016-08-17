@@ -1,11 +1,11 @@
 # Tutorial 4: Processes
 
 Beeing able to create a single program chain is cool, but it doesn't get us very far. Usually programs consist of multiple different parts where each can perform a special task and they work together to achive the final goal.
-Many Languages call these parts functions or methods. In MPL one is called a _process_.
+Many languages call these parts functions or methods. In MPL one is called a _process_.
 
-Each MPL process relates to a command chain in Minecraft. Therefor a process can either be _impulse_ or _repeat_. The special thing about a process in contrast to the simple scripts we had before is that a process can be called remotely both by the player and by other commandblocks.
+Each MPL process relates to a command chain in Minecraft. Therefor a process can either be _impulse_ or _repeat_. The special thing about a process in contrast to the simple scripts we had before is that a process can be called remotely both by the player and by other command blocks.
 
-The following script defines 2 processes which can calculate 5 to the power of 3
+The following program defines 2 processes which can calculate 5 to the power of 3
 ```groovy
 install {
   /scoreboard objectives add POW dummy
@@ -16,7 +16,7 @@ uninstall {
   /scoreboard objectives remove POW
 }
 
-process testPow {
+impulse process testPow {
   /scoreboard players set base POW 5
   /scoreboard players set exponent POW 3
   /scoreboard players set result POW 1
