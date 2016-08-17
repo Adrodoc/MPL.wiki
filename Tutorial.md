@@ -5,7 +5,7 @@ To get started for the tutorial you should:
 * [Download](https://github.com/Adrodoc55/MPL/releases) the latest Version of MPL
 * Start the Program by double clicking the Jar-File
 * Open your target Minecraft world
-* Make sure commandblocks are enabled in your world
+* Make sure command blocks are enabled in your world
 
 To prevent the Minecraft chat from being spammed and to improve performance,
 the first thing you should do is to execute the following two commands in Minecraft:
