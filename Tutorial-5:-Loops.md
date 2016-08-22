@@ -1,7 +1,7 @@
-# Tutorial 6: Loops
+# Tutorial 5: Loops
 
 Another fundamental programming concept is the concept of loops.
-Up until now loops could only be created by using the [[commandblock modifier|Tutorial 2: Commandblock modifier]] _repeat_ or by using a _repeat_ [[process|Tutorial 4: Processes]]. As a high level alternative MPL supports _while_ expressions. Currently there are 3 types of while loops:
+Up until now loops could only be created by using the [[command block modifier|Tutorial 2: Command block modifier]] _repeat_. As a high level alternative MPL supports _while_ expressions. Currently there are 3 types of while loops:
 
 1.: Normal while loop
 ```groovy
@@ -27,7 +27,7 @@ repeat {
 ```
 Within the repeat part you can use all familiar expressions.
 On top of that there are the new commands _break_ and _continue_,
-they behave just like in Java and can be _conditional_ or _invert_.
+they behave just like in [Java](https://docs.oracle.com/javase/tutorial/java/nutsandbolts/branch.html) and can be _conditional_ or _invert_.
 _break_ will stop executing the loop and continue the program behind the loop.
 _continue_ will stop executing the loop, recheck the condition and then either restart the loop if the condition was successful or continue the program behind the loop if the condition failed.
 
@@ -46,10 +46,10 @@ repeat {
 ```
 ## Timing
 
-A normal loop will run once per game tick (20 times per second),
+A normal loop will run once per [game tick](http://minecraft.gamepedia.com/Tick#Game_tick) (20 times per second),
 but certain expressions will slow down the clock.
-Every expression that interrupts a normal execution flow will slow down the surrounding loop by at least one tick. If you use _waitfor_ or _intercept_ in a loop, the iteration frequency is undefined.
-Because _break_ and _continue_ use up one tick the following loop will run once every 3 Ticks:
+Every expression that interrupts a normal execution flow will slow down the surrounding loop by at least one tick. If you use _waitfor_, _intercept_ or call a [[process|Tutorial 6: Processes]] in a loop, the iteration frequency is undefined as it might depend on external events.
+Because _break_ and _continue_ both interrupt the normal execution flow, each uses up one tick and the following loop will run once every 3 ticks:
 ```groovy
 repeat {
   /say hi
