@@ -2,7 +2,7 @@
 
 Checking for certain conditions is fundamental for any programming language. So far we can do this with the [[command block modifier|Tutorial 2: Command block modifier]] _conditional_ and _invert_. For more convenience MPL also supports _if_- and _else_-expressions. The syntax looks like this:
 ```groovy
-if: /testfor
+if: /testfor ...
 then {
   /say then part
   /multiple commands are allowed here
@@ -13,7 +13,7 @@ then {
 ```
 You can invert the condition like this:
 ```groovy
-if not: /testfor
+if not: /testfor ...
 then {
   ...
 }
