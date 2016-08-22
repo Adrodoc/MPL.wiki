@@ -1,4 +1,4 @@
-# Tutorial 4: Processes
+# Tutorial 6: Processes
 
 Beeing able to create a single program chain is cool, but it doesn't get us very far. Usually programs consist of multiple different parts where each can perform a special task and they work together to achive the final goal.
 Many languages call these parts functions or methods. In MPL one is called a _process_.
@@ -155,4 +155,3 @@ process calculateWinningScore {
   notify
 }
 ```
-Now that you know the basics of modifier and process interaction, we will focus on some higher level language features. For that let's look at [[Tutorial 5: If and else]].
