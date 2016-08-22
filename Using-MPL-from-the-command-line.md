@@ -23,7 +23,7 @@ With this option you can specify additional compiler options. Currently there ar
 * **delete-on-uninstall** delete all command blocks after uninstalling
 * **transmitter** - this option tells the compiler to use redstone blocks instead of the nbt _auto_
 
-You can use multiple options like this: `java -jar MPL-version.jar -c debug,transmitter`
+Multiple options are seperated by comma: `java -jar MPL-version.jar -c debug,transmitter`
 
 ### -o | --output
 With this option you can specify the output file. By default the output will be printed to standard out.
