@@ -1,6 +1,6 @@
 # Tutorial 5: If and else
 
-Checking for certain conditions is fundamental for any programming language. So far we can do this with the [[commandblock modifier|Tutorial 2: Commandblock modifier]] _conditional_ and _invert_. For more convenience MPL also supports _if_- and _else_-expressions. The syntax looks like this:
+Checking for certain conditions is fundamental for any programming language. So far we can do this with the [[command block modifier|Tutorial 2: Command block modifier]] _conditional_ and _invert_. For more convenience MPL also supports _if_- and _else_-expressions. The syntax looks like this:
 ```groovy
 if: /testfor
 then {
