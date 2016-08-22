@@ -21,4 +21,5 @@ We can install our program by simply placing a redstone block next to the start 
 
 ![Installation](http://i.imgur.com/EFitn8I.png)
 
-Before the installation executes all your commands it also installs all processes, so they can be used in the installation. Processes can also be used in the uninstallation. We will learn more about processes in [[Tutorial 4: Processes]].
+Before the installation executes all your commands it also installs all processes, so they can be used in the installation. Processes can also be used in the uninstallation. We will learn more about processes in [[Tutorial 6: Processes]].
+Now that you know the basics of MPL, we will focus on some higher level language features. For that let's look at [[Tutorial 4: If and else]].
