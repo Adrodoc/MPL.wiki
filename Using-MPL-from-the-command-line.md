@@ -18,17 +18,17 @@ where possible options include:
 ## Options
 
 ### -c | --option
-With this option you can specify additional compiler options. Currently there are two options:
+With this option you can specify additional compiler options. Currently there are three options:
 * **debug** - see [[Debugging MPL]]
 * **delete-on-uninstall** delete all command blocks after uninstalling
 * **transmitter** - this option tells the compiler to use redstone blocks instead of the nbt _auto_
 
-You can use both options like this: `java -jar MPL-version.jar -c debug,transmitter`
+You can use multiple options like this: `java -jar MPL-version.jar -c debug,transmitter`
 
 ### -o | --output
 With this option you can specify the output file. By default the output will be printed to standard out.
 
-Example: `java -jar MPL-version.jar -o testFile.schematic`
+Example: `java -jar MPL-version.jar -o testFile.nbt`
 
 ### -t | --type
 With this option you can specify the output type. Currently there are four options:
