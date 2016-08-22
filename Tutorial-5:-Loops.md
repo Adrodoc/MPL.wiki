@@ -61,8 +61,7 @@ repeat {
 ```
 The next tutorial will cover processes, that allow you to split your code into small parts to better organize them: [[Tutorial 6: Processes]].
 
-Maybe planned:
-
+## Maybe planned
 ```groovy
 for current in @e[tag=param]
 repeat (
