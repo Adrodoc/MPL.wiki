@@ -59,7 +59,7 @@ repeat {
   conditional: continue
 }
 ```
-The next tutorial will cover processes, that allow you to split your code into small parts to better organize them.
+The next tutorial will cover processes, that allow you to split your code into small parts to better organize them: [[Tutorial 6: Processes]].
 
 Maybe planned:
 
