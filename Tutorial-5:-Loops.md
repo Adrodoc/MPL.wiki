@@ -28,8 +28,8 @@ repeat {
 Within the repeat part you can use all familiar expressions.
 On top of that there are the new commands _break_ and _continue_,
 they behave just like in [Java](https://docs.oracle.com/javase/tutorial/java/nutsandbolts/branch.html) and can be _conditional_ or _invert_.
-_break_ will stop executing the loop and continue the program behind the loop.
-_continue_ will stop executing the loop, recheck the condition and then either restart the loop if the condition was successful or continue the program behind the loop if the condition failed.
+* _break_ will stop executing the loop and continue the program behind the loop.
+* _continue_ will stop executing the loop, recheck the condition and then either restart the loop if the condition was successful or continue the program behind the loop if the condition failed.
 
 You can even label loops to _break_ or _continue_ multiple nested loops at once.
 To label a loop and use the label follow this syntax:
@@ -49,6 +49,7 @@ repeat {
 A normal loop will run once per [game tick](http://minecraft.gamepedia.com/Tick#Game_tick) (20 times per second),
 but certain expressions will slow down the clock.
 Every expression that interrupts a normal execution flow will slow down the surrounding loop by at least one tick. If you use _waitfor_, _intercept_ or call a [[process|Tutorial 6: Processes]] in a loop, the iteration frequency is undefined as it might depend on external events.
+
 Because _break_ and _continue_ both interrupt the normal execution flow, each uses up one tick and the following loop will run once every 3 ticks:
 ```groovy
 repeat {
