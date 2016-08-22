@@ -48,7 +48,7 @@ The keyword _stop_ is the counterpart of start and is used to stop a _repeat_ pr
 
 ## Timing and Synchronisation
 
-When calling _start_ for another process it does not start that process immediately. Instead the other process is started 1 gametick later. To illustrate this you can try out the following program:
+When calling _start_ for another process it does not start that process immediately. Instead the other process is started 1 [game tick](http://minecraft.gamepedia.com/Tick#Game_tick) later. To illustrate this you can try out the following program:
 ```groovy
 // start the main process with: /execute @e[name=main] ~ ~ ~ setblock ~ ~ ~ redstone_block
 impulse process main {
@@ -67,7 +67,7 @@ starting program
 I am the main process
 I am the other process
 ```
-This is because the process "main" finished execution in the first gametick and then in the second gametick the other process is started. If you want to wait for another process, for instance because you want to use a result of a calculation you can use the keyword _waitfor_:
+This is because the process "main" finished execution in the first game tick and then in the second game tick the other process is started. If you want to wait for another process, for instance because you want to use a result of a calculation you can use the keyword _waitfor_:
 ```groovy
 // start the main process with: /execute @e[name=main] ~ ~ ~ setblock ~ ~ ~ redstone_block
 process main {
@@ -88,7 +88,7 @@ starting program
 I am the other process
 I am the main process
 ```
-Do you notice how the two lines in the output are swapped? This program now takes 3 gameticks to run:
+Do you notice how the two lines in the output are swapped? This program now takes 3 game ticks to run:
 
 1. The main process is started and then stops itself to wait for the other prozess
 2. Now the other process is started, finishes and tells the main process to continue with execution (via the keyword _notify_)
