@@ -1,4 +1,4 @@
-# Tutorial 5: If and else
+# Tutorial 4: If and else
 
 Checking for certain conditions is fundamental for any programming language. So far we can do this with the [[command block modifier|Tutorial 2: Command block modifier]] _conditional_ and _invert_. For more convenience MPL also supports _if_- and _else_-expressions. The syntax looks like this:
 ```groovy
@@ -75,4 +75,4 @@ repeat process testForWinner {
   }
 }
 ```
-Now that we know all about _if_ expressions it's time to look at another fundamental language feature. Continue with [[Tutorial 6: Loops]].
+Now that we know all about _if_ expressions it's time to look at another fundamental language feature. Continue with [[Tutorial 5: Loops]].
