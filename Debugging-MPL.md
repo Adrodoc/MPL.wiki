@@ -13,7 +13,7 @@ then {
   breakpoint
 }
 ```
-When a breakpoint is encountered during program execution, a message containing file and line number is printed and you get the option to teleport yourself to the breakpoint or continue the execution via tellraw. During this time all processes and loops of that program are suspended, so you can savely view and edit the environment like scoreboard values and entities.
+When a breakpoint is encountered during program execution, a message containing file and line number is printed and you get the option to teleport yourself to the breakpoint or continue the execution via tellraw. During this time all processes of that program are suspended, so you can savely view and edit the environment like scoreboard values and entities.
 
 SCREENSHOT
 
