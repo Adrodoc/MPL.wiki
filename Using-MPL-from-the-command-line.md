@@ -38,3 +38,13 @@ With this option you can specify the output type. Currently there are four optio
 * **filter** - Creates a python file that can be used as an MCEdit filter
 
 Example: `java -jar MPL-version.jar -t command`
+
+### -v | --version
+With this option you can specify the target Minecraft version. This defaults to the newest supported version. Be careful, because this might include snapshots of future Minecraft versions. Because most versions do not change Minecraft significantly there are only a few versions implemented in MPL. If the specified version is not supported directly you will be told what implementation is used on the command line.
+Example: ```
+java -jar MPL-version.jar -v 1.10 ...
+Falling back to version 15w35a (1.9)
+...
+java -jar MPL-version.jar -v 16w39c
+Falling back to version 16w32a (1.11)
+```
