@@ -95,7 +95,7 @@ Do you notice how the two lines in the output are swapped? This program now take
 3. The main process continues and the whole program comes to an end
 
 As you can see, _waitfor_ actually just waits for the other process to execute _notify_. It is eqivalent to writing `waitfor notify other`. 
-You can also wait for a process to be started via `waitfor other`.
+You can also wait for a process to be started via `waitfor other`. Instead of starting and waiting for the other process you can call it: `other()` wich is equivalent to `start other waitfor`.
 
 ***
 
