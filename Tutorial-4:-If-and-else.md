@@ -33,12 +33,11 @@ uninstall {
 }
 
 // start: /execute @e[name=startZombieGame] ~ ~ ~ setblock ~ ~ ~ redstone_block
-process startZombieGame {
+impulse process startZombieGame {
   /say starting new zombie challenge
   /execute @a ~ ~ ~ summon Zombie
   /scoreboard players reset @a ZombieKills
-  start testForWinner
-  waitfor
+  testForWinner()
   /say the winner is @p[score_ZombieKills_min=1]
 }
 
