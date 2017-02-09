@@ -90,7 +90,7 @@ I am the main process
 ```
 Do you notice how the two lines in the output are swapped? This program now takes 3 game ticks to run:
 
-1. The main process is started and then stops itself to wait for the other prozess
+1. The main process is started and then stops itself to wait for the other process
 2. Now the other process is started, finishes and tells the main process to continue with execution (via the keyword _notify_)
 3. The main process continues and the whole program comes to an end
 
