@@ -44,7 +44,7 @@ You can also manually play around with the scoreboard values and call the proces
 
 The keyword _start_ (`start myProcess`) is used to start a process, it can only have a _conditional_ modifier (_conditional_ or _invert_).
 
-The keyword _stop_ is the counterpart of start and is used to stop a _repeat_ process. Like _start_, _stop_ can have a process identifier (`stop myProcess`). If no identifier is specified, it stops the current process. _Stop_ can have the same modifer as _start_.
+The keyword _stop_ is the counterpart of start and is used to stop a _repeat_ process. Like _start_, _stop_ can have a process identifier (`stop myProcess`). If no identifier is specified, it stops the current process. _Stop_ can have the same modifier as _start_.
 
 ## Timing and Synchronisation
 
