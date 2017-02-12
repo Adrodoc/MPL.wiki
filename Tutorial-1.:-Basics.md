@@ -1,4 +1,4 @@
-# Tutorial 1: Basics
+# Tutorial 1.: Basics
 The best way to learn MPL is to open it up and try the examples for yourself.
 
 To get started for the tutorial you should:
