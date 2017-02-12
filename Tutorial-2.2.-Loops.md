@@ -3,7 +3,7 @@ Up until now loops could only be created by using the [[command block modifier|T
 
 1. While loop
 ```groovy
-while: /testfor
+while: /testfor ...
 repeat {
   /say I am beeing repeated
   /say me too!
@@ -14,7 +14,7 @@ repeat {
 repeat {
   /say I am beeing repeated
   /say me too!
-} do while: /testfor
+} do while: /testfor ...
 ```
 3. Infinite loop
 ```groovy
