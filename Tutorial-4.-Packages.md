@@ -1,5 +1,3 @@
-# Tutorial 4: Packages
-
 As applications get bigger you might feel the need to separate loosely coupled parts of code into different files. That way it is easier to keep the code organized and easy to understand.
 As long as your ".mpl"-files are in the same directory you can access them as usual.
 If you want to _call_ or _start_ an MPL process that is located in a file in a different directory you can import that file like this:
