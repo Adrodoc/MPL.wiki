@@ -43,7 +43,7 @@ repeat process testForWinner {
   /testfor @p[score_ZombieKills_min=1]
   conditional: /kill @e[type=Zombie]
   // if no zombies were killed by the previous command, this process will not stop
-  conditional: notify
+  conditional: notify testForWinner
   conditional: stop
 }
 ```
