@@ -7,7 +7,7 @@ This can be done by running the MPL jar file from the command line with addition
 
 You can for example run `java -jar MPL-version.jar --help` to get more information on the possible options:
 ```
-java -jar mpl-ide-1.2.0-standalone.jar -h
+java -jar mpl-compiler-1.2.1-standalone.jar -h
 Usage: java -jar MPL.jar [options] <src-file>
   Options:
     -h, --help
@@ -23,7 +23,7 @@ Usage: java -jar MPL.jar [options] <src-file>
       Possible Values: [structure, command, schematic, cbse, filter]
     -v, --version
       Specify the target Minecraft version
-      Default: 16w32a (1.11)
+      Default: 16w32a (1.11+)
 ```
 
 ## Options
