@@ -32,14 +32,14 @@ they behave just like in [Java](https://docs.oracle.com/javase/tutorial/java/nut
 You can even label loops to _break_ or _continue_ multiple nested loops at once.
 To label a loop and use the label follow this syntax:
 ```groovy
-outerLabel: while: /testfor
+outerLabel: while: /testfor ...
 repeat {
   middleLabel: repeat {
     innerLabel: repeat {
       break outerLabel
       // continue outerLabel
     }
-  } do while: /testfor
+  } do while: /testfor ...
 }
 ```
 # Timing
