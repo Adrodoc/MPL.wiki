@@ -1,7 +1,7 @@
 # Tutorial 2.2: Loops
 
 Another fundamental programming concept is the concept of loops.
-Up until now loops could only be created by using the [[command block modifier|Tutorial 1.2. Command block modifier]] _repeat_. As a high level alternative MPL supports _while_ expressions. Currently there are 3 types of while loops:
+Up until now loops could only be created by using the [[command block modifier|Tutorial 1.2. Command block modifiers]] _repeat_. As a high level alternative MPL supports _while_ expressions. Currently there are 3 types of while loops:
 
 1. While loop
 ```groovy
