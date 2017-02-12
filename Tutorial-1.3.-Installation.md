@@ -1,5 +1,3 @@
-# Tutorial 1.3: Installation
-
 In the second tutorial we learned about command block modifiers that make our life easier, because we don't have to manually adjust the generated command blocks. But even with these, we still have to manually set up a scoreboard for our counter to work. For this small example it was ok, but as you write bigger programs you will notice that the installation of a program can get very complicated. Therefor MPL allows you to generate the installation and uninstallation with ease.
 
 The following program completes our counter from the previous tutorials:
