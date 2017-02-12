@@ -59,7 +59,7 @@ repeat {
   conditional: continue
 }
 ```
-The next tutorial will cover processes, which allow you to split your code into small parts to better organize it: [[Tutorial 3. Processes]].
+The next tutorial will cover processes, which allow you to split your code into smaller parts to better organize it: [[Tutorial 3. Processes]].
 
 # Maybe planned
 ```groovy
