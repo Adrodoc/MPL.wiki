@@ -56,7 +56,7 @@ repeat process testForWinner {
   if: /testfor @p[score_ZombieKills_min=1]
   then {
     /kill @e[type=Zombie]
-    notify
+    notify testForWinner
     stop
   }
 }
@@ -67,7 +67,7 @@ repeat process testForWinner {
   if: /testfor @p[score_ZombieKills_min=1]
   then {
     /kill @e[type=Zombie]
-    conditional: notify
+    conditional: notify testForWinner
     conditional: stop
   }
 }
