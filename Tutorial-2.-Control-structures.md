@@ -4,3 +4,5 @@ Control structures are the basic decision-making process in computing, the are u
 MPL supports the following control structures:
 * [[If-Then-Else Statements|Tutorial 2.1. If and else]]
 * [[While Statements|Tutorial 2.2. Loops]]
+
+Let's take a look at [[Tutorial 2.1. If and else]].
