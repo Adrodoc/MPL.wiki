@@ -1,5 +1,5 @@
 Beeing able to create a single program chain is cool, but it doesn't get us very far.
-Usually programs consist of multiple different parts where each can perform a special task and they work together to achive the final goal.
+Usually programs consist of multiple different parts. Each can perform a special task and they work together to achieve the final goal.
 Many languages call these parts functions or methods.
 In MPL one is called a _process_.
 In MPL there are two different types of processes:
