@@ -53,7 +53,8 @@ Because _break_ and _continue_ both interrupt the normal execution flow, each us
 repeat {
   /say hi
   invert: break
-  /this is an invalid command
+  // The next command will always fail
+  /testforblock ~ ~ ~ sandstone
   conditional: continue
 }
 ```
