@@ -55,7 +55,7 @@ This works the same way with repeat processes.
 A remote process can also be started by a player.
 If you compile your program with the [[compiler option transmitter|Using-MPL-from-the-command-line#-c----option]] you can place a redstone_block at the process as we have seen above:
 `/execute @e[name=myProcess] ~ ~ ~ setblock ~ ~ ~ redstone_block`.
-If you are not using that compiler option you need to set the first command block to be [[always active|Tutorial 1.2. Command block modifier]]:
+If you are not using that compiler option you need to set the first command block to be [[always active|Tutorial 1.2. Command block modifiers]]:
 `/execute @e[name=myProcess] ~ ~ ~ blockdata ~ ~ ~ {auto:1}`.
 
 When you start an impulse process its contents are executed and then the process terminates.
@@ -75,7 +75,7 @@ repeat process myProcess {
 Due to [MC-97060](https://bugs.mojang.com/browse/MC-97060) the contents of a repeat process are executed once more after stopping the process.
 Because of that the say command of the last example is executed twice.
 
-Both start and stop can have a [[_conditional_ modifier|Tutorial 1.2. Command block modifier]]:
+Both start and stop can have a [[_conditional_ modifier|Tutorial 1.2. Command block modifiers]]:
 ```groovy
 install {
   /say A say command is always successful
