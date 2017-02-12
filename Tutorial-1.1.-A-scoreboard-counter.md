@@ -1,5 +1,3 @@
-# Tutorial 1.1: A scoreboard counter
-
 For our first application we will create a counter. It should count the positive integers from 1 to 9.
 We will use a dummy scoreboard COUNTER to increment the number every [gametick](http://minecraft.gamepedia.com/Tick#Game_tick) and display it. For information on Minecraft's scoreboard system visit the [Minecraft Wiki](http://minecraft.gamepedia.com/Scoreboard).
 
