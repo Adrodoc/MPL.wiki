@@ -1,5 +1,3 @@
-# Tutorial 3.1: Remote processes
-
 Each remote process relates to a command chain in Minecraft.
 Therefor a remote process can either be _impulse_ or _repeat_.
 The special thing about remote processes in contrast to the simple scripts we had before is that they can be called remotely both by the player and by other command blocks.
@@ -37,7 +35,7 @@ In the sidebar you should now be able to see the correct result of 125.
 You can also manually play around with the scoreboard values and call the process `pow` to calculate different results.
 To call the process `pow` use this command: `/execute @e[name=pow] ~ ~ ~ setblock ~ ~ ~ redstone_block`.
 
-## Starting and stopping
+# Starting and stopping
 
 To start a process in a program you can use the keyword `start` with the name of the process.
 You can do this in another process or in the installation / uninstallation:
@@ -92,7 +90,7 @@ impulse process notStarted {
 }
 ```
 
-## Timing
+# Timing
 
 When starting another process it does not start that process immediately.
 Instead the other process is started 1 [game tick](http://minecraft.gamepedia.com/Tick#Game_tick) later.
