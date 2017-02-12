@@ -1,5 +1,3 @@
-# Tutorial 3: Processes
-
 Beeing able to create a single program chain is cool, but it doesn't get us very far.
 Usually programs consist of multiple different parts where each can perform a special task and they work together to achive the final goal.
 Many languages call these parts functions or methods.
