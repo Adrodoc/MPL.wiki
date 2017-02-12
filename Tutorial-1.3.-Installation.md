@@ -23,4 +23,4 @@ We can install our program by simply placing a redstone block next to the start 
 
 Before the installation executes all your commands it also installs all processes, so they can be used in the installation. Processes can also be used in the uninstallation. We will learn more about processes in [[Tutorial 3.1. Remote processes|Tutorial 3.1. Remote processes#starting and stopping]].
 
-But first you should know how to make [comments](Tutorial 1.4. Comments).
+But first you should learn how to make comments in [[Tutorial 1.4. Comments]].
