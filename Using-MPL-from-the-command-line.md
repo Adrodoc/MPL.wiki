@@ -7,12 +7,23 @@ This can be done by running the MPL jar file from the command line with addition
 
 You can for example run `java -jar MPL-version.jar --help` to get more information on the possible options:
 ```
-Usage: java -jar MPL.jar <options> <src-file>
-where possible options include:
-  -h | --help                                   Print information about the commandline usage
-  -c | --option <option1>[,<option2>...]        Specify compiler options; for instance: debug or transmitter
-  -o | --output <path>                          Specify an output file (defaults to stdout)
-  -t | --type schematic|command|filter          Specify the output type (defaults to structure)
+java -jar mpl-ide-1.2.0-standalone.jar -h
+Usage: java -jar MPL.jar [options] <src-file>
+  Options:
+    -h, --help
+      Print information about the commandline usage
+    -c, --option
+      Specify compiler options; for instance: debug or transmitter
+    -o, --output
+      Specify an output file
+      Default: stdout
+    -t, --type
+      Specify the output type
+      Default: structure
+      Possible Values: [structure, command, schematic, cbse, filter]
+    -v, --version
+      Specify the target Minecraft version
+      Default: 16w32a (1.11)
 ```
 
 ## Options
