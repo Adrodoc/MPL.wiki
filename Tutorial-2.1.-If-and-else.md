@@ -47,7 +47,7 @@ repeat process testForWinner {
   conditional: stop
 }
 ```
-This program will start a game with the goal to kill a zombie. After printing out a start message the program summons a zombie at every player. The player that kills it's zombie the fastest wins. This program works fine in multiplayer, but it does not work in singleplayer. The problem is, that the command `/kill @e[type=Zombie]`, which is supposed to clean up the zombies of the loosing players, fails if there is no zombie left. In singleplayer only one zombie is summoned, so once the player kills it to win the game the kill command will fail and the two following conditional commands will not be executed.
+This program will start a game with the goal to kill a zombie. After printing out a start message the program summons a zombie at every player. The player that kills its zombie the fastest wins. This program works fine in multiplayer, but it does not work in singleplayer. The problem is, that the command `/kill @e[type=Zombie]`, which is supposed to clean up the zombies of the loosing players, fails if there is no zombie left. In singleplayer only one zombie is summoned, so once the player kills it to win the game the kill command will fail and the two following conditional commands will not be executed.
 When using an _if_ expression this does not happen, because every command in the _then_ part only depends on the condition, not on the previous command. You can still make the commands in the _then_ part _conditional_ or _invert_ if you want that behaviour.
 
 The correct way to implement the `testForWinner` process looks like this:
