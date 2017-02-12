@@ -7,7 +7,7 @@ Every command can have 3 modifiers in the following order:
 * _conditional_: can be **unconditional**, **conditional** or **invert**
 * _redstone_: can be **needs redstone** or **always active**
 
-With this we can now ajust our counter of the first tutorial, so we don't have to manually set the the first command to be repeating:
+With this we can now adjust our counter of the first tutorial, so we don't have to manually set the the first command to be repeating:
 ```groovy
 repeat: /scoreboard players add @a COUNTER 1
 /scoreboard players set @a[score_COUNTER_min=10] COUNTER 1
