@@ -1,7 +1,7 @@
 Another fundamental programming concept is the concept of loops.
 Up until now loops could only be created by using the [[command block modifier|Tutorial 1.2. Command block modifiers]] _repeat_. As a high level alternative MPL supports _while_ expressions. Currently there are 3 types of while loops:
 
-1. While loop
+* While loop
 ```groovy
 while: /testfor ...
 repeat {
@@ -9,21 +9,21 @@ repeat {
   /say me too!
 }
 ```
-2. Do while loop
+* Do while loop
 ```groovy
 repeat {
   /say I am beeing repeated
   /say me too!
 } do while: /testfor ...
 ```
-3. Infinite loop
+* Infinite loop
 ```groovy
 repeat {
   /say I am beeing repeated
   /say me too!
 }
 ```
-Within the repeat part you can use all familiar expressions.
+Within the _repeat_ part you can use all familiar expressions.
 On top of that there are the new commands _break_ and _continue_,
 they behave just like in [Java](https://docs.oracle.com/javase/tutorial/java/nutsandbolts/branch.html) and can be _conditional_ or _invert_.
 * _break_ will stop executing the loop and continue the program behind the loop.
