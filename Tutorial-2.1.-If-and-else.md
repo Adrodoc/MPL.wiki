@@ -18,7 +18,7 @@ then {
 ```
 The then and else parts may contain any expressions like _start_, _stop_ and _while_. Nested _if_ statements are allowed too.
 
-## The difference between if and multiple conditionals
+# The difference between if and multiple conditionals
 The main advantage of _if_ over the _conditional_ and _invert_ modifiers is that several commands can savely depend on one condition. If you use a series of conditional commands you are at the risk of failing due to side effects.
 To better understand this risk look at the following program:
 ```groovy
