@@ -1,5 +1,3 @@
-# Tutorial 2.2: Loops
-
 Another fundamental programming concept is the concept of loops.
 Up until now loops could only be created by using the [[command block modifier|Tutorial 1.2. Command block modifiers]] _repeat_. As a high level alternative MPL supports _while_ expressions. Currently there are 3 types of while loops:
 
@@ -44,7 +42,7 @@ repeat {
   } do while: /testfor
 }
 ```
-## Timing
+# Timing
 
 A normal loop will run once per [game tick](http://minecraft.gamepedia.com/Tick#Game_tick) (20 times per second),
 but certain expressions will slow down the clock.
@@ -61,7 +59,7 @@ repeat {
 ```
 The next tutorial will cover processes, that allow you to split your code into small parts to better organize them: [[Tutorial 3. Processes]].
 
-## Maybe planned
+# Maybe planned
 ```groovy
 for current in @e[tag=param]
 repeat (
