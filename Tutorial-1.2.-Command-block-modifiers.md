@@ -1,8 +1,8 @@
-# Tutorial 1.2: Command block modifier
+# Tutorial 1.2: Command block modifiers
 In the first tutorial we learned how to compile and import an application into Minecraft, but we had to manually adjust a few things because we didn't use any MPL-specific syntax.
-Now we will cover command block modifier that specify whether an _impulse_, _chain_ or _repeat_ command block will be generated and whether or not it is _conditional_ or _needs redstone_. For information on command block modifier in  Minecraft visit the [Minecraft Wiki](http://minecraft.gamepedia.com/Command_Block#Modification).
+Now we will cover command block modifiers that specify whether an _impulse_, _chain_ or _repeat_ command block will be generated and whether or not it is _conditional_ or _needs redstone_. For information on command block modifiers in  Minecraft visit the [Minecraft Wiki](http://minecraft.gamepedia.com/Command_Block#Modification).
 
-Every command can have 3 modifier in the following order:
+Every command can have 3 modifiers in the following order:
 * _mode_: can be **impulse**, **chain** or **repeat**
 * _conditional_: can be **unconditional**, **conditional** or **invert**
 * _redstone_: can be **needs redstone** or **always active**
