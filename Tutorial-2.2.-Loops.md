@@ -48,7 +48,7 @@ A normal loop will run once per [game tick](http://minecraft.gamepedia.com/Tick#
 but certain expressions will slow down the clock.
 Every expression that interrupts a normal execution flow will slow down the surrounding loop by at least one tick. If you use _waitfor_, _intercept_ or call a [[process|Tutorial 3. Processes]] in a loop, the iteration frequency is undefined as it might depend on external events.
 
-Because _break_ and _continue_ both interrupt the normal execution flow, each uses up one tick and the following loop will run once every 3 ticks:
+Because _break_ and _continue_ both can interrupt the normal execution flow, each uses up one tick even if not executed and the following loop will run once every 3 ticks:
 ```groovy
 repeat {
   // The say command is always successful
