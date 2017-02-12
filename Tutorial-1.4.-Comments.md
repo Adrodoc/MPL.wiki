@@ -1,5 +1,3 @@
-# Tutorial 1.4: Comments
-
 Sometimes the code does not speak for itself and you want to leave some hints for later.
 In those cases you want to add comments to your code.
 
