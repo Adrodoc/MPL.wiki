@@ -14,7 +14,7 @@ impulse process impulseProcess {
 }
 
 repeat process repeatProcess {
-  /say I am an repeat process
+  /say I am a repeat process
 }
 
 process inlineProcess {
