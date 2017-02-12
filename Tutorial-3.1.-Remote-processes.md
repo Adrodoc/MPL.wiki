@@ -75,7 +75,7 @@ repeat process myProcess {
 Due to [MC-97060](https://bugs.mojang.com/browse/MC-97060) the contents of a repeat process are executed once more after stopping the process.
 Because of that the say command of the last example is executed twice.
 
-Both start and stop can have a [[_conditional_ modifier|Tutorial 1.2. Command block modifiers]]:
+Both start and stop can have a [[conditional modifier|Tutorial 1.2. Command block modifiers]]:
 ```groovy
 install {
   /say A say command is always successful
