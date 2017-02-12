@@ -16,7 +16,7 @@ uninstall {
 repeat: /scoreboard players add @a COUNTER 1
 /scoreboard players set @a[score_COUNTER_min=10] COUNTER 1
 ```
-When we now generate the commands we can see that 2 additional chains have been generated. The lower one is the installation and the upper one the uninstallation.
+When we now import the commands into Minecraft we can see that 2 additional chains have been generated. The lower one is the installation and the upper one the uninstallation.
 We can install our program by simply placing a redstone block next to the start of the installation. The uninstallation works just the same obviously.
 
 ![Installation](http://i.imgur.com/EFitn8I.png)
