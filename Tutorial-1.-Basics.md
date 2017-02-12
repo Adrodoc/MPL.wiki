@@ -1,6 +1,9 @@
 # Tutorial 1: Basics
-The best way to learn MPL is to open it up and try the examples for yourself.
 
+Before you start this tutorial you should have have basic knowledge of Minecraft commands.
+You can find a lot of information about Minecraft's command system in the [Minecraft Wiki](http://minecraft.gamepedia.com/Commands)
+
+The best way to learn MPL is to open it up and try the examples for yourself.
 To get started for the tutorial you should:
 * [Download](https://github.com/Adrodoc55/MPL/releases) the latest Version of MPL
 * Start the program by double clicking the jar-file
