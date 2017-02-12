@@ -3,11 +3,11 @@ Usually programs consist of multiple different parts. Each can perform a special
 Many languages call these parts functions or methods.
 In MPL they are called _processes_.
 
-In MPL there are two different types of processes:
+In MPL there are two different types of _processes_:
 * [[remote|Tutorial 3.1. Remote processes]]
 * [[inline|Tutorial 3.2. Inline processes]]
 
-A process can be defined like this:
+A _process_ can be defined like this:
 ```groovy
 impulse process impulseProcess {
   /say I am an impulse process
