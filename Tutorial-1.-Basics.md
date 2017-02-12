@@ -12,4 +12,4 @@ To prevent the Minecraft chat from being spammed and to improve performance, the
 * /gamerule logAdminCommands false
 
 Ok let's get started with MPL shall we?
-Start with [[Tutorial 1.1|Tutorial 1.1. A scoreboard counter]].
+Start with [[Tutorial 1.1. A scoreboard counter]].
