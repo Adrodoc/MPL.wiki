@@ -1,4 +1,4 @@
-# Tutorial 2: Command block modifier
+# Tutorial 1.2: Command block modifier
 In the first tutorial we learned how to compile and import an application into Minecraft, but we had to manually adjust a few things because we didn't use any MPL-specific syntax.
 Now we will cover command block modifier that specify whether an _impulse_, _chain_ or _repeat_ command block will be generated and whether or not it is _conditional_ or _needs redstone_. For information on command block modifier in  Minecraft visit the [Minecraft Wiki](http://minecraft.gamepedia.com/Command_Block#Modification).
 
@@ -27,4 +27,4 @@ Note that:
 
 The invert modifier works exactly like a conditional command, but in reverse. It will only activate when the previous command did not succeed. Because the _/say_ command is always successful when it is executed, the invert of the last example depends on the `/execute ... /testfor` command.
 
-Our counter from the first tutorial is still not complete. In [[Tutorial 3: Installation]] we will learn how to automatically create the scoreboards for our program.
+Our counter from the first tutorial is still not complete. In [[Tutorial 1.3. Installation]] we will learn how to automatically create the scoreboards for our program.
