@@ -1,4 +1,4 @@
-#Tutorial 7 Packages
+# Tutorial 4: Packages
 
 As applications get bigger you might feel the need to separate loosely coupled parts of code into different files. That way it is easier to keep the code organized and easy to understand.
 As long as your ".mpl"-files are in the same directory you can access them as usual.
