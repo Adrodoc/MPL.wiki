@@ -1,6 +1,6 @@
 Each remote process relates to a command chain in Minecraft.
 Therefor a remote process can either be _impulse_ or _repeat_.
-The special thing about remote processes in contrast to the simple scripts we had before is that they can be called remotely both by the player and by other command blocks.
+The special thing about remote processes in contrast to the simple programs we had before is that they can be called remotely both by the player and by other command blocks.
 
 The following program defines 2 remote processes which can calculate 5 to the power of 3
 ```groovy
