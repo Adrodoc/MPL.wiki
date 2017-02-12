@@ -21,4 +21,4 @@ We still need to setup the scoreboard, so we can actually use the counter. For t
 
 Now we can change the first generated command block to be **repeat** and **needs redstone** and supply it with a redstone signal. Voila we have a counter.
 
-Continue with [[Tutorial 1.2. Command block modifier]].
+Continue with [[Tutorial 1.2. Command block modifiers]].
