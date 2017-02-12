@@ -1,3 +1,3 @@
 # Tutorial 3.2: Inline processes
 
-TODO
+This is already implemented, please bug the developer to write some documentation.
