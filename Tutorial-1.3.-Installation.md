@@ -17,7 +17,7 @@ repeat: /scoreboard players add @a COUNTER 1
 /scoreboard players set @a[score_COUNTER_min=10] COUNTER 1
 ```
 When we now import the commands into Minecraft (see [[Tutorial 1.1|Tutorial 1.1. A scoreboard counter]]) we can see that 2 additional chains have been generated. The lower one is the installation and the upper one the uninstallation.
-We can install our program by simply placing a redstone block next to the start of the installation (were the stone block is in the picture). The uninstallation works just the same obviously.
+We can install our program by simply placing a redstone block next to the start of the installation (where the stone block is in the picture). The uninstallation works just the same obviously.
 
 ![Installation](http://i.imgur.com/EFitn8I.png)
 
