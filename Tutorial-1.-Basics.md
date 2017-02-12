@@ -1,5 +1,3 @@
-# Tutorial 1: Basics
-
 Before you start this tutorial you should have have basic knowledge of Minecraft commands.
 You can find a lot of information about Minecraft's command system in the [Minecraft Wiki](http://minecraft.gamepedia.com/Commands)
 
