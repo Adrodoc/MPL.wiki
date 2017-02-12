@@ -2,8 +2,8 @@ Beeing able to create a single program chain is cool, but it doesn't get us very
 Usually programs consist of multiple different parts. Each can perform a special task and they work together to achieve the final goal.
 Many languages call these parts functions or methods.
 In MPL one is called a _process_.
-In MPL there are two different types of processes:
 
+In MPL there are two different types of processes:
 * [[remote|Tutorial 3.1. Remote processes]]
 * [[inline|Tutorial 3.2. Inline processes]]
 
