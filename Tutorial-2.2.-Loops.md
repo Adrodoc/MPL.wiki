@@ -25,7 +25,7 @@ repeat {
 ```
 Within the _repeat_ part you can use all familiar expressions.
 On top of that there are the new commands _break_ and _continue_,
-they behave just like in [Java](https://docs.oracle.com/javase/tutorial/java/nutsandbolts/branch.html) and can be _conditional_ or _invert_.
+they behave just like in [Java](https://docs.oracle.com/javase/tutorial/java/nutsandbolts/branch.html) and can be _conditional_ or _invert_ed.
 * _break_ will stop executing the loop and continue the program behind the loop.
 * _continue_ will stop executing the loop, recheck the condition and then either restart the loop if the condition was successful or continue the program behind the loop if the condition failed.
 
