@@ -51,6 +51,7 @@ Every expression that interrupts a normal execution flow will slow down the surr
 Because _break_ and _continue_ both interrupt the normal execution flow, each uses up one tick and the following loop will run once every 3 ticks:
 ```groovy
 repeat {
+  // The say command is always successful
   /say hi
   invert: break
   // The next command will always fail
