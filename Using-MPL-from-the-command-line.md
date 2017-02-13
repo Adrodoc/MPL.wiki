@@ -3,7 +3,7 @@
 The MPL compiler can not only be used from the GUI of the built in IDE, but also from the command line.
 This can be done by running the MPL jar-file from the command line with additional arguments:
 
-`java -jar MPL-version.jar <options> <src-file>`
+`java -jar MPL.jar [options] <src-file>`
 
 You can for example run `java -jar MPL-version.jar --help` to get more information on the possible options:
 ```
