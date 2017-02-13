@@ -100,7 +100,7 @@ impulse process notStarted {
 
 # Timing
 
-When starting another process it does not start that process immediately.
+When you start another process it does not start that process immediately.
 Instead the other process is started 1 [game tick](http://minecraft.gamepedia.com/Tick#Game_tick) later.
 To illustrate this you can try out the following program:
 ```groovy
