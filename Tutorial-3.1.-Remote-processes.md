@@ -49,7 +49,7 @@ install {
 }
 
 impulse process myProcess {
-  /say Hello my name is myProcess
+  /say Hi my name is myProcess
 }
 ```
 This works the same way with repeat processes.
@@ -73,7 +73,7 @@ install {
 }
 
 repeat process myProcess {
-  /say Hello my name is myProcess
+  /say Hi my name is myProcess
   stop
 }
 ```
