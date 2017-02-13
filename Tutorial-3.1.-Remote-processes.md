@@ -124,7 +124,7 @@ starting program
 I am the main process
 I am the other process
 ```
-This is because the process "main" finished execution in the first game tick and then in the second game tick the other process is started.
+This is because the process "main" finished execution in the first [game tick](http://minecraft.gamepedia.com/Tick#Game_tick) and then in the second [game tick](http://minecraft.gamepedia.com/Tick#Game_tick) the other process is started.
 If you want to wait for another process, for instance because you want to use a result of a calculation you can **call** the process instead:
 ```groovy
 install {
@@ -148,7 +148,7 @@ starting program
 I am the other process
 I am the main process
 ```
-Do you notice how the two lines in the output are swapped? This program now takes 3 game ticks to run:
+Do you notice how the two lines in the output are swapped? This program now takes 3 [game ticks](http://minecraft.gamepedia.com/Tick#Game_tick) to run:
 
 1. The main process is started and then stops itself to wait for the other process
 2. Now the other process is started, finishes and tells the main process to continue with execution
