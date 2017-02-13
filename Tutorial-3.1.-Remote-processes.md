@@ -142,7 +142,7 @@ process other {
   notify
 }
 ```
-Now the output should look different:
+Now the output should look like this:
 ```
 starting program
 I am the other process
