@@ -64,7 +64,8 @@ If you are not using that compiler option you need to set the first command bloc
 `/execute @e[name=myProcess] ~ ~ ~ blockdata ~ ~ ~ {auto:1}`
 
 When you start an impulse process its contents are executed and then the process terminates.
-A repeat process behaves a bit different: It acts like an infinite [[while loop|Tutorial 2.2. Loops]], so it does not stop on its own.
+A repeat process behaves a bit differently.
+It acts like an infinite [[while loop|Tutorial 2.2. Loops]], so it does not stop on its own.
 To stop a repeat process you have to use the keyword `stop` with the name of the process.
 If you want to stop the repeat process you are currently in you can omit the process name:
 ```groovy
