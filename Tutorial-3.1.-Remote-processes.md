@@ -154,4 +154,4 @@ Do you notice how the two lines in the output are swapped? This program now take
 2. Now the other process is started, finishes and tells the main process to continue with execution
 3. The main process continues and the whole program comes to an end
 
-In [[Tutorial 3.3. Events]] we will take a closer look at how this works, but first you should learn about inline processes which can be a great alternative to remote processes in [[Tutorial 3.2. Inline processes]].
+In [[Tutorial 3.3. Events]] we will take a closer look at how this works, but first you should learn about _inline processes_ which can be a great alternative to remote processes in [[Tutorial 3.2. Inline processes]].
