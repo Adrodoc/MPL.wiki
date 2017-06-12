@@ -22,15 +22,17 @@ This will print:
 We can now use variables! Isn't that awesome?
 ```
 
-You can also use a variable defined in a different file. All you have to do is [[import that file|Tutorial 4. Packages]].
+Variables that are declared within a process are called local variables. On the other hand variables declared outside of a process are global. Global variables can even be used across files. All you have to do is [[import|Tutorial 4. Packages]] the file that contains the global variable.
 A variable declared in the current file will always be used over an imported variable, but you can get around that by using the qualified variable name. The qualified name of a variable is the file name (without extension) and variable name seperated by a dot.
 
 main.mpl:
 ```groovy
 import "other.mpl"
 
-String myVariable = "We can now use variables!"
-impulse: /say ${other.myVariable} Isn't that awesome?
+impulse process main {
+  String myVariable = "We can now use variables!"
+  impulse: /say ${other.myVariable} Isn't that awesome?
+}
 ```
 other.mpl
 ```groovy
@@ -40,3 +42,5 @@ This will print:
 ```
 We can even use variables from other files! Isn't that awesome?
 ```
+
+Please note that variables declared in a script file (a file with commands that are not wrapped in a [[process|Tutorial 3. Processes]]) are always local variables.
