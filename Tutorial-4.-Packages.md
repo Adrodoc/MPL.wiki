@@ -13,3 +13,5 @@ If you want to include all processes of a file whether they are referenced or no
 include "subdirectory/myfile.mpl"
 include "../folder1"
 ```
+
+Continue with [[Tutorial 5. Variables]].
