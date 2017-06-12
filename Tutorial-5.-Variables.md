@@ -27,7 +27,7 @@ A variable declared in the current file will always be used over an imported var
 
 main.mpl:
 ```groovy
-import "directory/other.mpl"
+import "myDirectory/other.mpl"
 
 impulse process main {
   String myVariable = "We can now use variables!"
