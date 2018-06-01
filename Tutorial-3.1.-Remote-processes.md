@@ -131,15 +131,14 @@ install {
   start main
 }
 
-process main {
+impulse process main {
   /say starting program
   other()
   /say I am the main process
 }
 
-process other {
+impulse process other {
   /say I am the other process
-  notify
 }
 ```
 Now the output should look like this:
