@@ -64,7 +64,7 @@ If the condition of a conditional _waitfor_ is not met, the program will just co
 // Tag yourself as the winner: /scoreboard players tag @p add winner
 // Remove winner tag from yourself: /scoreboard players tag @p remove winner
 
-// start with: /execute @e[name=main] ~ ~ ~ /setblock ~ ~ ~ redstone_block
+// start with: /execute @e[name=main] ~ ~ ~ setblock ~ ~ ~ redstone_block
 impulse process main {
   /say starting program
   /testfor @p[tag=winner]
